@@ -1,0 +1,76 @@
+/* Stitz & Zeager, College Trigonometry 3rd corrected ed. — reading styles */
+:root{
+  --ink:#1a1a1a; --rule:#c9d3dd; --box:#eef2f6; --accent:#21295c; --muted:#5b6b7b;
+  --measure:40rem;
+}
+html{ -webkit-text-size-adjust:100%; }
+body{
+  margin:0 auto; padding:1.25rem 1.25rem 5rem; max-width:var(--measure);
+  font:1.05rem/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;
+  color:var(--ink); background:#fff;
+}
+@media (min-width:60rem){ body{ font-size:1.1rem; } }
+
+h2,h3,h4,h5{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent); line-height:1.25; }
+h3{ font-size:1.5rem; margin:2rem 0 .75rem; }
+h4{ font-size:1.2rem; margin:1.75rem 0 .6rem; }
+h5{ font-size:1.05rem; margin:1.5rem 0 .5rem; }
+
+p{ margin:.7rem 0; }
+a{ color:#1a4f8a; }
+a:hover{ background:#eef4fb; }
+
+/* figures */
+.szfig{ margin:1.5rem 0; text-align:center; }
+.szfig img{ max-width:100%; height:auto; }
+
+/* the book's grey result panels: definitions, theorems, equations */
+.resultbox{
+  background:var(--box); border:1px solid var(--rule); border-left:4px solid var(--accent);
+  padding:.85rem 1rem; margin:1.5rem 0; border-radius:2px;
+}
+.resultbox p:first-child{ margin-top:0; }
+.resultbox p:last-child{ margin-bottom:0; }
+.theorem .head{ color:var(--accent); }
+
+/* exercise and answer lists */
+ol{ padding-left:2.2rem; }
+li{ margin:.45rem 0; }
+ol ol{ margin:.35rem 0; }
+
+/* math */
+math{ font-size:1em; }
+.szfig + p{ margin-top:1rem; }
+
+/* footnotes */
+.footnotes{ margin-top:2.5rem; padding-top:.75rem; border-top:1px solid var(--rule);
+  font-size:.9rem; color:var(--muted); }
+.footnotes a{ color:#1a4f8a; }
+
+/* page navigation tex4ht emits */
+.crosslinks{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.85rem;
+  color:var(--muted); padding:.5rem 0; border-bottom:1px solid var(--rule); margin-bottom:1rem; }
+.crosslinks + .crosslinks{ border-bottom:0; border-top:1px solid var(--rule); margin:2rem 0 0; }
+
+/* tables: tex4ht uses them for layout as well as data, so only
+   the book's own ruled cells get rules */
+table{ border-collapse:collapse; margin:1.25rem auto; }
+td,th{ padding:.25rem .55rem; vertical-align:middle; }
+td.hline,td.cline,.tabular td[style*="border"]{ border-color:var(--rule); }
+table.equation,table.equation-star{ margin:1rem auto; }
+
+/* contents page */
+.sub{ color:var(--muted); margin-top:-.5rem; }
+ol.toc{ list-style:none; padding-left:0; }
+ol.toc li{ margin:.35rem 0; }
+ol.toc a{ text-decoration:none; display:flex; gap:.6rem; padding:.35rem .5rem; border-radius:3px; }
+ol.toc a:hover{ background:#eef4fb; }
+ol.toc .n{ flex:0 0 3.2rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lic{ margin-top:2.5rem; padding-top:.9rem; border-top:1px solid var(--rule);
+      font-size:.85rem; color:var(--muted); }
+#sz-home{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.85rem; margin:0 0 .25rem; }
+
+/* cancelled terms: tex4ht would rasterise these, so they are marked in CSS */
+.cancel{ position:relative; }
+.cancel::after{ content:""; position:absolute; left:-.08em; right:-.08em; top:50%;
+  border-top:1.5px solid currentColor; transform:rotate(-12deg); }
