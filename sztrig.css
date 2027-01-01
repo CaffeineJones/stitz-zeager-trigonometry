@@ -164,3 +164,6 @@ body > h3:first-child{ margin-top:.71rem; }
 
 /* a real math font: stretchy fences, radicals and fractions render properly */
 math{ font-family:"STIX Two Math","Latin Modern Math","Cambria Math","TeX Gyre Termes Math",serif; }
+
+/* TeX puts a thin space before an operator name, none after it */
+math mi.qopname{ padding-left:.167em; }
