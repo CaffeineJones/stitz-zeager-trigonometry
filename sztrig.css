@@ -143,4 +143,4 @@ a.qnum[href]:hover, a.anum[href]:hover{ background:#eef4fb; color:#1a4f8a; }
 .topnav{ position:sticky; top:0; z-index:5; background:#fff;
   padding-top:.4rem; border-bottom:1px solid var(--rule); margin-bottom:1rem; }
 .topnav .crosslinks{ border-bottom:0; margin-bottom:0; padding-bottom:.35rem; }
-h2, h3, h4, h5{ scroll-margin-top:4.2rem; }
+h2, h3, h4, h5{ scroll-margin-top:calc(var(--navh, 4.2rem) + .7rem); }
