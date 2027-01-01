@@ -167,3 +167,6 @@ math{ font-family:"STIX Two Math","Latin Modern Math","Cambria Math","TeX Gyre T
 
 /* TeX puts a thin space before an operator name, none after it */
 math mi.qopname{ padding-left:.167em; }
+
+/* the nav is one line: a tighter separator than nbsp · nbsp */
+.chapnav .sep{ display:inline-block; margin:0 .34em; color:var(--rule); }
