@@ -12,8 +12,8 @@ body{
 @media (min-width:60rem){ body{ font-size:1.1rem; } }
 
 h2,h3,h4,h5{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent); line-height:1.25; }
-h3{ font-size:1.5rem; margin:2rem 0 .75rem; }
-h4{ font-size:1.2rem; margin:1.75rem 0 .6rem; }
+h3{ font-size:1.5rem; margin:1.2rem 0 .3rem; }
+h4{ font-size:1.2rem; margin:1.1rem 0 .2rem; }
 h5{ font-size:1.05rem; margin:1.5rem 0 .5rem; }
 
 p{ margin:.7rem 0; }
@@ -60,10 +60,10 @@ td.hline,td.cline,.tabular td[style*="border"]{ border-color:var(--rule); }
 table.equation,table.equation-star{ margin:1rem auto; }
 
 /* contents page */
-.sub{ color:var(--muted); margin-top:-.5rem; }
-ol.toc{ list-style:none; padding-left:0; }
-ol.toc li{ margin:.35rem 0; }
-ol.toc a{ text-decoration:none; display:flex; gap:.6rem; padding:.35rem .5rem; border-radius:3px; }
+.sub{ color:var(--muted); margin:-.4rem 0 .2rem; }
+ol.toc{ list-style:none; padding-left:0; margin:.2rem 0 0; }
+ol.toc li{ margin:0; }
+ol.toc a{ text-decoration:none; display:flex; gap:.6rem; padding:.1rem .45rem; border-radius:3px; }
 ol.toc a:hover{ background:#eef4fb; }
 ol.toc .n{ flex:0 0 3.2rem; color:var(--muted); font-variant-numeric:tabular-nums; }
 .lic{ margin-top:2.5rem; padding-top:.9rem; border-top:1px solid var(--rule);
@@ -79,7 +79,19 @@ ol.toc .n{ flex:0 0 3.2rem; color:var(--muted); font-variant-numeric:tabular-num
 .chapnav{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.85rem; color:var(--muted);
   margin:.2rem 0 0; padding:0; border:0; }
 
-h4 > a{ color:inherit; text-decoration:none; }
-h4 > a:hover{ text-decoration:underline; background:none; }
+h4 > a{ color:inherit; text-decoration:none; display:block;
+  padding:.1rem .45rem; border-radius:3px; }
+h4 > a:hover{ background:#eef4fb; text-decoration:none; }
 
 .chapnav .here{ color:var(--ink); font-weight:600; }
+
+/* chapter-page section list: whole line is the target, like the contents page */
+.sectionTOCS{ margin:.4rem 0 0; }
+.sectionTOCS span.sectionToc,
+.sectionTOCS span.subsectionToc{ display:block; }
+.sectionTOCS a{ display:flex; gap:.6rem; align-items:baseline;
+  padding:.1rem .45rem; border-radius:3px; text-decoration:none; }
+.sectionTOCS a:hover{ background:#eef4fb; }
+.sectionTOCS .num{ flex:0 0 3.6rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+.sectionTOCS span.subsectionToc a{ padding-left:1.8rem; }
+.sectionTOCS span.subsectionToc .num{ flex:0 0 3.6rem; }
