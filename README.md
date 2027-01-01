@@ -5,9 +5,8 @@ by Carl Stitz and Jeff Zeager, converted from the authors' LaTeX source to HTML.
 
 The text is unchanged. The conversion rebuilds all mfpic figures as SVG,
 preserves exercise numbering and cross-references, and adds a contents page,
-an index and a stylesheet for screen reading.
+an index, and a stylesheet for screen reading.
 
-Licensed [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/),
-the authors' own licence. This is a modified version.
+Licensed [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). This is a modified version.
 
 Source: https://www.stitz-zeager.com/
