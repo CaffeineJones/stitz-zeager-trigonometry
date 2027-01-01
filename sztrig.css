@@ -121,7 +121,7 @@ h2.chapterHead .titlemark{ margin-right:.45rem; }
 #sz-home a:hover, .chapnav a:hover, .crosslinks a:hover{ text-decoration:none; background:#eef4fb; }
 
 /* index entries: section links match the rest of the book */
-.theindex{ margin:.5rem 0; padding-bottom:calc(100vh - var(--navh, 4.2rem)); }
+.theindex{ margin:.5rem 0; }
 span.index-item, span.index-subitem, span.index-subsubitem{ display:block; }
 span.index-subitem{ padding-left:1.4rem; }
 span.index-subsubitem{ padding-left:2.8rem; }
@@ -155,3 +155,6 @@ a.qnum[href]:hover, a.anum[href]:hover{ background:#eef4fb; color:#1a4f8a; }
 h3.idxletter{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent);
   font-size:1.05rem; margin:1.1rem 0 .2rem; padding-bottom:.15rem;
   border-bottom:1px solid var(--rule); }
+
+/* room under the last letter so it can scroll up to the nav */
+.idxtail{ height:calc(100vh - var(--navh, 4.2rem) - 6rem); }
