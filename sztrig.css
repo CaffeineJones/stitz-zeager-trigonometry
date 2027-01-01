@@ -121,7 +121,7 @@ h2.chapterHead .titlemark{ margin-right:.45rem; }
 #sz-home a:hover, .chapnav a:hover, .crosslinks a:hover{ text-decoration:none; background:#eef4fb; }
 
 /* index entries: section links match the rest of the book */
-.theindex{ margin:.5rem 0; }
+.theindex{ margin:.5rem 0; padding-bottom:calc(100vh - var(--navh, 4.2rem)); }
 span.index-item, span.index-subitem, span.index-subsubitem{ display:block; }
 span.index-subitem{ padding-left:1.4rem; }
 span.index-subsubitem{ padding-left:2.8rem; }
