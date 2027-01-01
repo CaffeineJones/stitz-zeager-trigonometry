@@ -158,3 +158,6 @@ h3.idxletter{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent)
 
 /* room under the last letter so it can scroll up to the nav */
 .idxtail{ height:calc(100vh - var(--navh, 4.2rem) - 6rem); }
+
+/* contents title sits where the nav line sits on every other page */
+body > h3:first-child{ margin-top:.71rem; }
