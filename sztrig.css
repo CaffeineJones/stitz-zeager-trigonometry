@@ -141,7 +141,7 @@ a.qnum[href]:hover, a.anum[href]:hover{ background:#eef4fb; color:#1a4f8a; }
 
 /* the top navigation stays put, so every heading link lands the same way */
 .topnav{ position:sticky; top:0; z-index:5; background:#fff;
-  padding-top:.4rem; border-bottom:1px solid var(--rule); margin-bottom:1rem; }
+  margin-top:-1.25rem; padding-top:1.65rem; border-bottom:1px solid var(--rule); margin-bottom:1rem; }
 .topnav .crosslinks{ border-bottom:0; margin-bottom:0; padding-bottom:.35rem; }
 /* the fragment target is tex4ht's anchor inside the heading, not the heading */
 [id]{ scroll-margin-top:calc(var(--navh, 4.2rem) + .7rem); }
