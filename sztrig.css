@@ -161,3 +161,6 @@ h3.idxletter{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent)
 
 /* contents title sits where the nav line sits on every other page */
 body > h3:first-child{ margin-top:.71rem; }
+
+/* a real math font: stretchy fences, radicals and fractions render properly */
+math{ font-family:"STIX Two Math","Latin Modern Math","Cambria Math","TeX Gyre Termes Math",serif; }
