@@ -1,0 +1,926 @@
+<!DOCTYPE html> 
+<html lang="en-US" xml:lang="en-US" > 
+<head><title>Solving Equations Using the Inverse Trigonometric Functions. In Sections 1.2 and</title> 
+<meta  charset="utf-8" /> 
+<meta name="generator" content="TeX4ht (https://tug.org/tex4ht/)" /> 
+<meta name="viewport" content="width=device-width,initial-scale=1" /> 
+<link rel="stylesheet" type="text/css" href="book.css?v=b63e2fd5" />
+<link rel="stylesheet" type="text/css" href="sztrig.css?v=df8b8ef7" /> 
+<meta name="src" content="book.tex" /> 
+</head><body 
+>
+<div class="topnav"><p class="chapnav"><a href="index.html">College Trigonometry</a><span class="sep">·</span><a href="bookch1.html">Chapter&nbsp;1</a><span class="sep">·</span><a href="bookse6.html">1.6</a><span class="sep">·</span><a href="bookse6-1.html">1.6.1</a><span class="sep">·</span><a href="bookse6-2.html">1.6.2</a><span class="sep">·</span><a href="bookse6-3.html">1.6.3</a><span class="sep">·</span><span class="here">1.6.4</span><span class="sep">·</span><a href="bookse6-ex.html">Exercises and Answers</a><span class="sep">·</span><a href="bookse6-3.html">prev</a><span class="sep">·</span><a href="bookse6-ex.html">next</a></p></div><h4 class="subsectionHead"><span class="titlemark">1.6.4   </span> <a 
+ id="x8-2700010.6.4"></a>Solving Equations Using the Inverse Trigonometric Functions.</h4>
+<!--l. 969--><p class="noindent" >In Sections <a 
+href="bookse2.html#x4-600010.2">1.2<!--tex4ht:ref: TheUnitCircle --></a> and <a 
+href="bookse3.html#x5-1000010.3">1.3<!--tex4ht:ref: CircularFunctions --></a>, we learned how to solve equations like
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math> for angles
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi></math> and
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>1</mn></math> for real
+numbers <!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>.
+In each case, we ultimately appealed to the Unit Circle and relied on the
+fact that the answers corresponded to a set of ‘common angles’ listed on
+page <a 
+href="bookse2.html#x4-6066x3">79<!--tex4ht:ref: commonanglesunitcircle --></a>. If, on the other hand, we had been asked to find all angles with
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math> or solve
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math> for real
+numbers <!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>,
+we would have been hard-pressed to do so. With the introduction of the
+                                                                     
+
+                                                                     
+inverse trigonometric functions, however, we are now in a position to solve
+these equations. A good parallel to keep in mind is how the square root
+function can be used to solve certain quadratic equations. The equation
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>x</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><mn>4</mn></math> is a lot
+like <!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math>
+in that it has friendly, ‘common value’ answers
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">±</mo><mn>2</mn></math>. The equation
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>x</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>, on the other
+hand, is a lot like <!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>.
+We know<span class="footnote-mark"><a 
+href="bookse1-ex.html#fn12x1"><sup class="textsuperscript">12</sup></a></span><a 
+ id="x8-27001f12"></a>
+there are answers, but we can’t express them using ‘friendly’
+numbers.<span class="footnote-mark"><a 
+href="bookse1-ex.html#fn13x1"><sup class="textsuperscript">13</sup></a></span><a 
+ id="x8-27002f13"></a>
+To solve <!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>x</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>,
+we make use of the square root function and write
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">±</mo><msqrt><mrow><mn>7</mn></mrow></msqrt></math>. We can
+certainly <span 
+class="cmti-10x-x-109">approximate </span>these answers using a calculator, but as far as exact answers go, we
+leave them as <!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">±</mo><msqrt><mrow><mn>7</mn></mrow></msqrt></math>.
+In the same way, we will use the arcsine function to solve
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>, as
+seen in the following example.
+</p>
+   <div class="newtheorem">
+<!--l. 971--><p class="noindent" ><span class="head">
+<a 
+ id="x8-27003r7"></a>
+<span 
+class="cmbx-10x-x-109">Example 1.6.7.</span>  </span> Solve the following equations.
+</p><!--l. 973--><p class="indent" >
+     </p><ol  class="enumerate1" >
+<li 
+  class="enumerate" id="x8-27005x1">
+     <!--l. 975--><p class="noindent" > Find all angles <!--l. 975--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi></math>
+     for which <!--l. 975--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>.
+     </p></li>
+<li 
+  class="enumerate" id="x8-27007x2">
+     <!--l. 977--><p class="noindent" > Find all real numbers <!--l. 977--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>
+     for which <!--l. 977--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math>
+                                                                     
+
+                                                                     
+     </p></li>
+<li 
+  class="enumerate" id="x8-27009x3">
+     <!--l. 979--><p class="noindent" > Solve <!--l. 979--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mspace width="0.17em" class="thinspace"/><mi class="qopname">sec</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>5</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac><mspace width="0.17em" class="thinspace"/></math>
+     for <!--l. 979--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi></math>.
+</p>
+     </li></ol>
+<!--l. 983--><p class="indent" >   <span 
+class="cmbx-10x-x-109">Solution.</span>
+</p><!--l. 985--><p class="indent" >
+     </p><ol  class="enumerate1" >
+<li 
+  class="enumerate" id="x8-27011x1">
+     <!--l. 987--><p class="noindent" >If <!--l. 987--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>,
+     then the terminal side of <!--l. 987--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi></math>,
+     when plotted in standard position, intersects the Unit Circle at <!--l. 987--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>y</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>.
+     Geometrically, we see that this happens at two places: in Quadrant I
+     and Quadrant II. If we let <!--l. 987--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>
+     denote the acute solution to the equation, then all the solutions to this
+     equation in Quadrant I are coterminal with <!--l. 987--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>,
+     and <!--l. 987--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>
+     serves as the reference angle for all of the solutions to this equation in
+     Quadrant II.
+</p>
+     <div class="tabular"> <table id="TBL-139" class="tabular" 
+ 
+><colgroup id="TBL-139-1g"><col 
+id="TBL-139-1" /><col 
+id="TBL-139-2" /></colgroup><tr  
+ style="vertical-align:baseline;" id="TBL-139-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-139-1-1"  
+class="td11"> <div class="szfig"><img src="figs/10_6/10_6_025.svg" alt="figure" /></div> </td><td  style="text-align:center; white-space:nowrap;" id="TBL-139-1-2"  
+class="td11">        <div class="szfig"><img src="figs/10_6/10_6_026.svg" alt="figure" /></div>  </td></tr><tr  
+ style="vertical-align:baseline;" id="TBL-139-2-"><td  style="text-align:center; white-space:nowrap;" id="TBL-139-2-1"  
+class="td11"> </td></tr></table>
+     </div>
+     <!--l. 1001--><p class="noindent" >Since <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>
+     isn’t the sine of any of the ‘common angles’ discussed earlier, we
+     use the arcsine functions to express our answers. The real number
+     <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arcsin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> is defined so
+     it satisfies <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>0</mn><mo 
+class="MathClass-rel">&#x003C;</mo><mi 
+>t</mi><mo 
+class="MathClass-rel">&#x003C;</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math>
+     with <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>.
+     Hence, <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arcsin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>
+     radians. Since the solutions in Quadrant I are all coterminal with
+     <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>, we get part of
+     our solution to be <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>α</mi><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arcsin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi></math>
+     for integers <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>k</mi></math>.
+     Turning our attention to Quadrant II, we get one solution to be
+                                                                     
+
+                                                                     
+     <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>π</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>α</mi></math>. Hence, the Quadrant
+     II solutions are <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>π</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>α</mi><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>π</mi><mo 
+class="MathClass-bin">−</mo><mi class="qopname">arcsin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi></math>,
+     for integers <!--l. 1001--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>k</mi></math>.
+     </p></li>
+<li 
+  class="enumerate" id="x8-27013x2">
+     <!--l. 1004--><p class="noindent" >We may visualize the solutions to
+     <!--l. 1004--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math> as
+     angles <!--l. 1004--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi></math>
+     with <!--l. 1004--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math>.
+     Since tangent is negative only in Quadrants II and IV, we focus our efforts
+     there.
+</p>
+     <div class="tabular"> <table id="TBL-140" class="tabular" 
+ 
+><colgroup id="TBL-140-1g"><col 
+id="TBL-140-1" /><col 
+id="TBL-140-2" /></colgroup><tr  
+ style="vertical-align:baseline;" id="TBL-140-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-140-1-1"  
+class="td11"> <div class="szfig"><img src="figs/10_6/10_6_027.svg" alt="figure" /></div> </td><td  style="text-align:center; white-space:nowrap;" id="TBL-140-1-2"  
+class="td11">        <div class="szfig"><img src="figs/10_6/10_6_028.svg" alt="figure" /></div>  </td></tr><tr  
+ style="vertical-align:baseline;" id="TBL-140-2-"><td  style="text-align:center; white-space:nowrap;" id="TBL-140-2-1"  
+class="td11"> </td></tr></table>
+     </div>
+     <!--l. 1020--><p class="noindent" >Since <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math>
+     isn’t the tangent of any of the ‘common angles’, we need to use
+     the arctangent function to express our answers. The real number
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arctan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></math> satisfies
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math> and
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-rel">&#x003C;</mo><mi 
+>t</mi><mo 
+class="MathClass-rel">&#x003C;</mo><mn>0</mn></math>. If we
+     let <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arctan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></math>
+     radians, we see that all of the Quadrant IV solutions to
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math> are coterminal
+     with <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi></math>.
+     Moreover, the solutions from Quadrant II differ by exactly
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>π</mi></math>
+     units from the solutions in Quadrant IV, so all the solutions to
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math> are of the form
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>β</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>π</mi><mi 
+>k</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arctan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>π</mi><mi 
+>k</mi></math> for some integer
+     <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>k</mi></math>. Switching back to the
+     variable <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>, we record
+     our final answer to <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn></math>
+     as <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arctan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>π</mi><mi 
+>k</mi></math> for
+     integers <!--l. 1020--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>k</mi></math>.
+     </p></li>
+<li 
+  class="enumerate" id="x8-27015x3">
+                                                                     
+
+                                                                     
+     <!--l. 1023--><p class="noindent" >The last equation we are asked to solve,
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sec</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>5</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>,
+     poses two immediate problems. First, we are not told whether or not
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi></math>
+     represents an angle or a real number. We assume the latter, but note
+     that we will use angles and the Unit Circle to solve the equation
+     regardless. Second, as we have mentioned, there is no universally
+     accepted range of the arcsecant function. For that reason, we adopt the
+     advice given in Section <a 
+href="bookse3.html#x5-1000010.3">1.3<!--tex4ht:ref: CircularFunctions --></a> and convert this to the cosine problem
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></math>.
+     Adopting an angle approach, we consider the equation
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></math>
+     and note that our solutions lie in Quadrants II and III. Since
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></math>
+     isn’t the cosine of any of the ‘common angles’, we’ll need to express
+     our solutions in terms of the arccosine function. The real number
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> is defined so
+     that <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-rel">&#x003C;</mo><mi 
+>t</mi><mo 
+class="MathClass-rel">&#x003C;</mo><mi 
+>π</mi></math> with
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></math>. If we let
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> radians, we
+     see that <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi></math>
+     is a Quadrant II angle. To obtain a Quadrant III angle solution, we may simply
+     use <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mi 
+>β</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>.
+     Since all angle solutions are coterminal with
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi></math> or
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mi 
+>β</mi></math>, we get our
+     solutions to <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></math>
+     to be <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>β</mi><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi></math> or
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>β</mi><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi></math> for integers
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>k</mi></math>. Switching back to the
+     variable <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi></math>, we record
+     our final answer to <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sec</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>5</mn></mrow><mrow 
+><mn>3</mn></mrow></mfrac></math>
+     as <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi></math> or
+     <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>3</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>π</mi><mi 
+>k</mi></math> for
+     integers <!--l. 1023--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>k</mi></math>.
+</p>
+     <div class="tabular"> <table id="TBL-141" class="tabular" 
+ 
+><colgroup id="TBL-141-1g"><col 
+id="TBL-141-1" /><col 
+id="TBL-141-2" /></colgroup><tr  
+ style="vertical-align:baseline;" id="TBL-141-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-141-1-1"  
+class="td11"> <div class="szfig"><img src="figs/10_6/10_6_029.svg" alt="figure" /></div> </td><td  style="text-align:center; white-space:nowrap;" id="TBL-141-1-2"  
+class="td11"><div class="szfig"><img src="figs/10_6/10_6_030.svg" alt="figure" /></div>  □  </td></tr><tr  
+ style="vertical-align:baseline;" id="TBL-141-2-"><td  style="text-align:center; white-space:nowrap;" id="TBL-141-2-1"  
+class="td11"> </td></tr></table>
+     </div>
+     </li></ol>
+                                                                     
+
+                                                                     
+   </div>
+<!--l. 1040--><p class="indent" >
+</p><!--l. 1042--><p class="indent" >   The reader is encouraged to check the answers found in Example <a 
+href="#x8-27003r7">1.6.7<!--tex4ht:ref: basicinverseeqns --></a> -
+both analytically and with the calculator (see Section <a 
+href="bookse6-3.html#x8-2600010.6.3">1.6.3<!--tex4ht:ref: sectionarcstuffoncalc --></a>). With practice, the
+inverse trigonometric functions will become as familiar to you as the square root
+function. Speaking of practice …
+</p><!--l. 1045--><p class="indent" >
+                                                                     
+
+                                                                     
+</p>
+   <div class="footnotes"><!--l. 17--><p class="indent" >     <span class="footnote-mark"><a 
+href="bookse1.html#fn1x1-bk"><sup class="textsuperscript">1</sup></a></span><span 
+class="cmr-9">But be aware that many books do! As always, be sure to check the context!</span></p>
+<!--l. 17--><p class="indent" >      <span class="footnote-mark"><a 
+href="bookse1.html#fn2x1-bk"><sup class="textsuperscript">2</sup></a></span><span 
+class="cmr-9">See page </span><a 
+href="bookse1.html#x3-2121x1"><span 
+class="cmr-9">29</span><!--tex4ht:ref: wrappingfunction --></a> <span 
+class="cmr-9">if you need a review of how we associate real numbers with angles in radian</span>
+<span 
+class="cmr-9">measure.</span></p>
+<!--l. 220--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn3x1-bk"><sup class="textsuperscript">3</sup></a></span><span 
+class="cmr-9">Alternatively, we could use the identity: </span><!--l. 220--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><msup><mrow 
+><mi class="qopname">sec</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math><span 
+class="cmr-9">.</span>
+<span 
+class="cmr-9">Since </span><!--l. 220--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math><span 
+class="cmr-9">,</span>
+<!--l. 220--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">sec</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mi 
+>x</mi></mrow></mfrac></math><span 
+class="cmr-9">.</span>
+<span 
+class="cmr-9">The reader is invited to work through this approach to see what, if any, difficulties arise.</span></p>
+<!--l. 385--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn4x1-bk"><sup class="textsuperscript">4</sup></a></span><span 
+class="cmr-9">It’s always a good idea to make sure the identities used in these situations are valid</span>
+<span 
+class="cmr-9">for                                                   all                                                   values</span>
+<!--l. 385--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>
+<span 
+class="cmr-9">under consideration. Check our work back in Example </span><a 
+href="bookse6.html#x8-23010r1"><span 
+class="cmr-9">1.6.1</span><!--tex4ht:ref: arccosinesineex --></a><span 
+class="cmr-9">. Were the identities we used</span>
+<span 
+class="cmr-9">there                                valid                                for                                all</span>
+<!--l. 385--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>
+<span 
+class="cmr-9">under consideration? A pedantic point, to be sure, but what else do you expect from this</span>
+<span 
+class="cmr-9">book?</span></p><!--l. 516--><p class="indent" > <span class="footnote-mark"><a 
+href="bookse1.html#fn5x1-bk"><sup class="textsuperscript">5</sup></a></span><span 
+class="cmr-9">…assuming the “Trigonometry Friendly” ranges are used.</span></p>
+<!--l. 691--><p class="indent" >      <span class="footnote-mark"><a 
+href="bookse1.html#fn6x1-bk"><sup class="textsuperscript">6</sup></a></span><span 
+class="cmr-9">…assuming the “Calculus Friendly” ranges are used.</span></p>
+<!--l. 691--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn7x1-bk"><sup class="textsuperscript">7</sup></a></span><span 
+class="cmr-9">Compare this with the similar result in Theorem </span><a 
+href="bookse6-1.html#x8-24003r28"><span 
+class="cmr-9">1.28</span><!--tex4ht:ref: arcsecantcosecantfunctionprops1 --></a><span 
+class="cmr-9">.</span></p>
+<!--l. 691--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn8x1-bk"><sup class="textsuperscript">8</sup></a></span><span 
+class="cmr-9">Compare this with the similar result in Theorem </span><a 
+href="bookse6-1.html#x8-24003r28"><span 
+class="cmr-9">1.28</span><!--tex4ht:ref: arcsecantcosecantfunctionprops1 --></a><span 
+class="cmr-9">.</span></p>
+<!--l. 890--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn9x1-bk"><sup class="textsuperscript">9</sup></a></span><span 
+class="cmr-9">It also confirms our domain!</span></p>
+<!--l. 905--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn10x1-bk"><sup class="textsuperscript">10</sup></a></span><span 
+class="cmr-9">Without Calculus, of course </span><span 
+class="cmr-9">…</span></p>
+<!--l. 935--><p class="indent" >      <span class="footnote-mark"><a 
+href="bookse1.html#fn11x1-bk"><sup class="textsuperscript">11</sup></a></span><span 
+class="cmr-9">The  authors  would  like  to  thank  Dan  Stitz  for  this  problem  and  associated</span>
+<span 
+class="cmr-9">graphics.</span></p>
+<!--l. 969--><p class="indent" >      <span class="footnote-mark"><a 
+href="bookse1.html#fn12x1-bk"><sup class="textsuperscript">12</sup></a></span><span 
+class="cmr-9">How do we know this again?</span></p>
+<!--l. 969--><p class="indent" >      <span class="footnote-mark"><a 
+href="bookse1.html#fn13x1-bk"><sup class="textsuperscript">13</sup></a></span><span 
+class="cmr-9">This is all, of course, a matter of opinion. For the record, the authors find</span>
+<!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">±</mo><msqrt><mrow><mn>7</mn></mrow></msqrt></math> <span 
+class="cmr-9">just as</span>
+<span 
+class="cmr-9">‘nice’ as </span><!--l. 969--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">±</mo><mn>2</mn></math><span 
+class="cmr-9">.</span></p>
+<!--l. 3490--><p class="noindent" ><span class="footnote-mark"><a 
+href="bookse1.html#fn14x1-bk"><sup class="textsuperscript">14</sup></a></span><span 
+class="cmr-9">The                                            equivalence                                            for</span>
+<!--l. 3490--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">±</mo><mn>1</mn></math>
+<span 
+class="cmr-9">can be verified independently of the derivation of the formula, but Calculus is required to</span>
+<span 
+class="cmr-9">fully           understand           what           is           happening           at           those</span>
+<!--l. 3490--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi></math>
+<span 
+class="cmr-9">values. You’ll see what we mean when you work through the details of the identity for</span>
+<!--l. 3490--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">tan</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>2</mn><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo></math>
+<span 
+class="cmr-9">For                               now,                               we                               exclude</span>
+<!--l. 3490--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">±</mo><mn>1</mn></math>
+<span 
+class="cmr-9">from our answer.</span></p>                                                                                               </div>
+
+<!--l. 49--><p class="indent" >   <a 
+ id="tailbookse6.html"></a>  </p> 
+<script>(function(){function m(){var n=document.querySelector(".topnav");if(!n)return;document.documentElement.style.setProperty("--navh",n.getBoundingClientRect().height+"px");}m();addEventListener("resize",m);addEventListener("load",m);})();</script>
+</body> 
+</html>
