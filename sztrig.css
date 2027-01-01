@@ -81,3 +81,5 @@ ol.toc .n{ flex:0 0 3.2rem; color:var(--muted); font-variant-numeric:tabular-num
 
 h4 > a{ color:inherit; text-decoration:none; }
 h4 > a:hover{ text-decoration:underline; background:none; }
+
+.chapnav .here{ color:var(--ink); font-weight:600; }
