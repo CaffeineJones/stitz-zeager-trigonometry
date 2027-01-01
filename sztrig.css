@@ -50,6 +50,7 @@ math{ font-size:1em; }
 /* page navigation tex4ht emits */
 .crosslinks{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.85rem;
   color:var(--muted); padding:.1rem 0 .5rem; border-bottom:1px solid var(--rule); margin:0 0 1rem; }
+.crosslinks p{ margin:0; }
 .crosslinks + .crosslinks{ border-bottom:0; border-top:1px solid var(--rule); margin:2rem 0 0; }
 
 /* tables: tex4ht uses them for layout as well as data, so only
@@ -106,3 +107,8 @@ h4 > a:hover{ background:#eef4fb; text-decoration:none; }
 h2.chapterHead{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent);
   font-size:1.6rem; line-height:1.2; margin:1rem 0 .2rem; }
 h2.chapterHead .titlemark{ margin-right:.45rem; }
+
+/* top navigation: no underlines, hover is the same blue box as the lists */
+#sz-home a, .chapnav a, .crosslinks a{ text-decoration:none;
+  padding:.05rem .3rem; margin:0 -.3rem; border-radius:3px; }
+#sz-home a:hover, .chapnav a:hover, .crosslinks a:hover{ text-decoration:none; background:#eef4fb; }
