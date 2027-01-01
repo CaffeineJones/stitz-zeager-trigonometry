@@ -1,4 +1,4 @@
-# College Trigonometry — HTML edition
+# Stitz and Zeager College Trigonometry — HTML edition
 
 Chapters 10 and 11 of *Precalculus*, Version ⌊π⌋ = 3, Corrected Edition (July 2013),
 by Carl Stitz and Jeff Zeager, converted from the authors' LaTeX source to HTML.
