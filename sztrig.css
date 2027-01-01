@@ -145,3 +145,12 @@ a.qnum[href]:hover, a.anum[href]:hover{ background:#eef4fb; color:#1a4f8a; }
 .topnav .crosslinks{ border-bottom:0; margin-bottom:0; padding-bottom:.35rem; }
 /* the fragment target is tex4ht's anchor inside the heading, not the heading */
 [id]{ scroll-margin-top:calc(var(--navh, 4.2rem) + .7rem); }
+
+/* index: letter bar and letter headings */
+.idxbar{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.95rem;
+  letter-spacing:.06em; margin:.6rem 0 1rem; color:var(--rule); }
+.idxbar a{ padding:.05rem .25rem; margin:0; border-radius:3px; }
+.idxbar span{ color:#c9d3dd; padding:.05rem .25rem; }
+h3.idxletter{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent);
+  font-size:1.05rem; margin:1.1rem 0 .2rem; padding-bottom:.15rem;
+  border-bottom:1px solid var(--rule); }
