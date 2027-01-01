@@ -62,11 +62,11 @@ table.equation,table.equation-star{ margin:1rem auto; }
 
 /* contents page */
 .sub{ color:var(--muted); margin:-.4rem 0 .2rem; }
-ol.toc{ list-style:none; padding-left:0; margin:.2rem 0 0; }
+ol.toc{ list-style:none; padding-left:0; margin:.2rem 0 0 -.4rem; }
 ol.toc li{ margin:0; }
-ol.toc a{ text-decoration:none; display:flex; gap:.6rem; padding:.1rem .45rem; border-radius:3px; }
+ol.toc a{ text-decoration:none; display:flex; gap:.45rem; padding:.12rem .4rem; border-radius:3px; }
 ol.toc a:hover{ background:#eef4fb; }
-ol.toc .n{ flex:0 0 3.2rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+ol.toc .n{ flex:0 0 3.3rem; color:var(--muted); font-variant-numeric:tabular-nums; }
 .lic{ margin-top:2.5rem; padding-top:.9rem; border-top:1px solid var(--rule);
       font-size:.85rem; color:var(--muted); }
 #sz-home{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.85rem; margin:0 0 .25rem; }
@@ -81,28 +81,29 @@ ol.toc .n{ flex:0 0 3.2rem; color:var(--muted); font-variant-numeric:tabular-num
   margin:.2rem 0 0; padding:0; border:0; }
 
 h4 > a{ color:inherit; text-decoration:none; display:block;
-  padding:.1rem .45rem; border-radius:3px; }
+  padding:.12rem .4rem; margin-left:-.4rem; border-radius:3px; }
 h4 > a:hover{ background:#eef4fb; text-decoration:none; }
 
 .chapnav .here{ color:var(--ink); font-weight:600; }
 
 /* chapter-page section list: whole line is the target, like the contents page */
-.sectionTOCS{ margin:.5rem 0 0; }
+.sectionTOCS{ margin:.5rem 0 0 -.4rem; }
 .sectionTOCS span.sectionToc,
-.sectionTOCS span.subsectionToc{ display:block; }
+.sectionTOCS span.subsectionToc{ display:block; margin-left:0 !important; }
 .sectionTOCS a{ display:flex; gap:.45rem; align-items:baseline;
   padding:.12rem .4rem; border-radius:3px; text-decoration:none; }
 .sectionTOCS a:hover{ background:#eef4fb; }
-.sectionTOCS .num{ color:var(--muted); font-variant-numeric:tabular-nums; }
+.sectionTOCS .num{ flex:0 0 3.3rem; text-align:left;
+  color:var(--muted); font-variant-numeric:tabular-nums; }
 
 /* sections sit flush left and read larger */
 .sectionTOCS span.sectionToc a{ font-size:1.06rem; font-weight:600; }
 .sectionTOCS span.sectionToc a{ margin-top:.3rem; }
-.sectionTOCS span.sectionToc .num{ flex:0 0 2.6rem; }
 
-/* subsections step in by one number column, and read smaller */
-.sectionTOCS span.subsectionToc a{ padding-left:3.05rem; font-size:.95rem; }
-.sectionTOCS span.subsectionToc .num{ flex:0 0 3.4rem; }
+
+/* subsections read smaller; no indent needed */
+.sectionTOCS span.subsectionToc a{ font-size:.95rem; }
+
 
 h2.chapterHead{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent);
   font-size:1.6rem; line-height:1.2; margin:1rem 0 .2rem; }
