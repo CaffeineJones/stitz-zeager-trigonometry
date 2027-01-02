@@ -175,3 +175,17 @@ math mi.qopname{ padding-left:.167em; }
 
 .resultbox.isthm{ background:#eef6ef; border-color:#b7cdbb; border-left:4px solid #2f6b46; }
 .resultbox.panelbox{ background:#fbf5e6; border:1px solid #d8c79b; }
+
+/* MathML Core dropped columnalign; map it to text-align */
+math mtd[columnalign="left"]{ text-align:left; }
+math mtd[columnalign="right"]{ text-align:right; }
+math mtd[columnalign="center"]{ text-align:center; }
+
+/* tabular rules: tex4ht's zero-height hline rows */
+table.tabular tr.hline > td{ border-top:1px solid currentColor; padding:0; height:0; }
+table.tabular tr.hline{ height:0; line-height:0; font-size:0; }
+table.tabular tr.hline > td > hr{ display:none; }
+
+table.tabular tr.bt > td{ border-top:1px solid currentColor; }
+table.tabular tr.bb > td{ border-bottom:1px solid currentColor; }
+table.tabular{ border-style:none; }   /* beat the rules= presentational hint */
