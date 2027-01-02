@@ -177,9 +177,9 @@ math mi.qopname{ padding-left:.167em; }
 .resultbox.panelbox{ background:#fbf5e6; border:1px solid #d8c79b; }
 
 /* MathML Core dropped columnalign; map it to text-align */
-math mtd[columnalign="left"]{ text-align:left; }
-math mtd[columnalign="right"]{ text-align:right; }
-math mtd[columnalign="center"]{ text-align:center; }
+math mtd[columnalign="left"]{ text-align:left; justify-items:start; }
+math mtd[columnalign="right"]{ text-align:right; justify-items:end; }
+math mtd[columnalign="center"]{ text-align:center; justify-items:center; }
 
 /* tabular rules: tex4ht's zero-height hline rows */
 table.tabular tr.hline > td{ border-top:1px solid currentColor; padding:0; height:0; }
@@ -198,3 +198,8 @@ table.tabular{ border-style:none; }   /* beat the rules= presentational hint */
 .subslist a:hover{ background:#eef4fb; }
 .subslist .num{ flex:0 0 3.3rem; text-align:left;
   color:var(--muted); font-variant-numeric:tabular-nums; }
+mtd.hlb{ border-bottom:1px solid currentColor; padding-bottom:.15em; }
+mtd.vr2{ border-right:3px double currentColor; padding-right:.3em; }
+mtd.hl{ border-top:1px solid currentColor; padding-top:.15em; }
+mtd.vr{ border-right:1px solid currentColor; padding-right:.3em; }
+math mtable.ruled mtd{ height:2.8em; box-sizing:border-box; align-content:center; }
