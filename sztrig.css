@@ -147,9 +147,9 @@ a.qnum[href]:hover, a.anum[href]:hover{ background:#eef4fb; color:#1a4f8a; }
 [id]{ scroll-margin-top:calc(var(--navh, 4.2rem) + .7rem); }
 
 /* index: letter bar and letter headings */
-.idxbar{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.95rem;
+.idxbar{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:.95rem; white-space:nowrap;
   letter-spacing:.06em; margin:.1rem 0 .35rem; color:var(--rule); }
-.idxbar a{ display:inline-block; width:1.9em; text-align:center;
+.idxbar a{ display:inline-block; width:1.5em; text-align:center;
   padding:.05rem 0; margin:0; border-radius:3px; }
 
 h3.idxletter{ font-family:"Helvetica Neue",Arial,sans-serif; color:var(--accent);
@@ -170,3 +170,5 @@ math mi.qopname{ padding-left:.167em; }
 
 /* the nav is one line: a tighter separator than nbsp · nbsp */
 .chapnav .sep{ display:inline-block; margin:0 .34em; color:var(--rule); }
+
+.chapnav .lbl{ color:var(--muted); }
