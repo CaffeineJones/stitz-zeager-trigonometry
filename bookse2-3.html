@@ -1,0 +1,2370 @@
+<!DOCTYPE html> 
+<html lang="en-US" xml:lang="en-US" > 
+<head><title>The Law of Cosines</title> 
+<meta  charset="utf-8" /> 
+<meta name="generator" content="TeX4ht (https://tug.org/tex4ht/)" /> 
+<meta name="viewport" content="width=device-width,initial-scale=1" /> 
+<link rel="stylesheet" type="text/css" href="book.css?v=b63e2fd5" />
+<link rel="stylesheet" type="text/css" href="sztrig.css?v=5f69b751" /> 
+<meta name="src" content="book.tex" /> 
+</head><body 
+>
+<div class="topnav"><p class="chapnav"><a href="index.html">College Trigonometry</a><span class="sep">·</span><a href="bookch2.html">Chapter&nbsp;2</a><span class="sep">·</span><a href="bookse2-3-ex.html">Exercises and Answers</a><span class="sep">·</span><a href="bookse2-2.html">prev</a><span class="sep">·</span><a href="bookse2-4.html">next</a><span class="sep">·</span><a href="bookli1.html">Index</a></p></div>
+   <h3 class="sectionHead"><span class="titlemark">2.3   </span> <a 
+ id="x13-4100011.3"></a>The Law of Cosines</h3>
+<!--l. 9--><p class="noindent" >In Section <a 
+href="bookse2-2.html#x12-3800011.2">2.2<!--tex4ht:ref: LawofSines --></a>, we developed the Law of Sines (Theorem <a 
+href="bookse2-2.html#x12-38007r2">2.2<!--tex4ht:ref: lawofsines --></a>) to
+enable us to solve triangles in the ‘Angle-Angle-Side’ (AAS), the
+‘Angle-Side-Angle’ (ASA) and the ambiguous ‘Angle-Side-Side’ (ASS) cases.
+In this section, we develop the Law of Cosines which handles solving
+triangles in the <a 
+ id="dx13-41001"></a>‘Side-Angle-Side’ (SAS) and <a 
+ id="dx13-41002"></a>‘Side-Side-Side’ (SSS)
+cases.<span class="footnote-mark"><a id="fn1x2-bk" href="#fn1x2"><sup class="textsuperscript">1</sup></a></span><a 
+ id="x13-41003f1"></a>
+We state and prove the theorem below.
+</p><!--l. 25--><p class="indent" >   <div class="resultbox isthm"><div class="bbm">
+</p>
+                                                                     
+
+                                                                     
+   <div class="newtheorem">
+<!--l. 25--><p class="noindent" ><span class="head">
+<a 
+ id="x13-41004r5"></a>
+<span 
+class="cmbx-10x-x-109">Theorem 2.5.</span>  </span> <a 
+ id="dx13-41005"></a><span 
+class="cmbx-10x-x-109">Law of Cosines: </span>Given a triangle with angle-side opposite
+pairs <!--l. 25--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>,
+<!--l. 25--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>
+and <!--l. 25--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>,
+the following equations hold
+</p>
+   <table class="equation-star"><tr><td>
+<!--l. 25--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mspace width="2em" class="qquad"/><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>a</mi><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mspace width="2em" class="qquad"/><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math></td></tr></table>
+<!--l. 25--><p class="indent" >   or, solving for the cosine in each equation, we have
+</p>
+   <table class="equation-star"><tr><td>
+<!--l. 25--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi></mrow></mfrac><mspace width="2em" class="qquad"/><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>2</mn><mi 
+>a</mi><mi 
+>c</mi></mrow></mfrac><mspace width="2em" class="qquad"/><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi></mrow></mfrac></math></td></tr></table>
+                                                                     
+
+                                                                     
+   </div>
+<!--l. 25--><p class="indent" >
+</p><!--l. 25--><p class="indent" >   </div></div>
+</p><!--l. 29--><p class="indent" >   To prove the theorem, we consider a generic triangle with the vertex of angle
+<!--l. 29--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math> at the origin with
+side <!--l. 29--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi></math> positioned along
+the positive <!--l. 29--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>x</mi></math>-axis.
+</p>
+<div class="center" 
+>
+<!--l. 31--><p class="noindent" >
+</p><!--l. 33--><p class="noindent" ><div class="szfig"><img src="figs/11_3/11_3_001.svg" alt="figure" /></div>
+</p>
+</div>
+<!--l. 37--><p class="indent" >   From this set-up, we immediately find that the coordinates of
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi></math> and
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>C</mi></math> are
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>0</mn><mo 
+class="MathClass-punc">,</mo><mn>0</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></math> and
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>C</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>b</mi><mo 
+class="MathClass-punc">,</mo><mn>0</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></math>.
+From Theorem <a 
+href="bookse1-2-1.html#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a>, we know that since the point
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>y</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math> lies on a circle
+of radius <!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi></math>, the
+coordinates of <!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi></math>
+are <!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>y</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mi 
+>B</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-punc">,</mo><mi 
+>c</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-close" stretchy="false">)</mo></math>. (This would
+be true even if <!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>
+were an obtuse or right angle so although we have drawn the case when
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>
+is acute, the following computations hold for any angle
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math> drawn in standard
+position where <!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>0</mn><mo 
+class="MathClass-rel">&#x003C;</mo><mi 
+>α</mi><mo 
+class="MathClass-rel">&#x003C;</mo><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo></math>.)
+We note that the distance between the points
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi></math> and
+<!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>C</mi></math> is none other than
+the length of side <!--l. 37--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi></math>.
+Using the distance formula, Precalculus Equation 1.1, we get
+</p>
+                                                                     
+
+                                                                     
+   <table class="equation-star"><tr><td>
+<!--l. 39--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mtable  align="axis" style=""  
+equalrows="false" columnlines="none none none" equalcolumns="false" class="array"><mtr><mtd 
+class="array"  columnalign="right"><mi 
+>a</mi></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msqrt><mrow><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">−</mo><mn>0</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow></msqrt></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:3.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msqrt><mrow><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow></msqrt></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:3.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:3.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:3.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:3.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>1</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mtd><mtd 
+class="array"  columnalign="right"><mstyle 
+class="text"><mtext  >Since </mtext><mstyle 
+class="math"><msup><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>1</mn></mstyle><mtext  ></mtext></mstyle></mtd></mtr><mtr 
+class="vspace" style="font-size:3.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd></mtr><!--rclr--></mtable></math></td></tr></table>
+<!--l. 49--><p class="indent" >   The remaining formulas given in Theorem <a 
+href="#x13-41004r5">2.5<!--tex4ht:ref: lawofcosines --></a> can be shown by
+simply reorienting the triangle to place a different vertex at the
+origin. We leave these details to the reader. What’s important about
+<!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi></math> and
+<!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math> in the above proof is
+that <!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math> is an angle-side
+opposite pair and <!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi></math>
+and <!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi></math> are the
+sides adjacent to <!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>
+– the same can be said of any other angle-side opposite pair in the triangle. Notice
+that the proof of the Law of Cosines relies on the distance formula which has its roots
+in the Pythagorean Theorem. That being said, the Law of Cosines can be thought of
+as a generalization of the Pythagorean Theorem. If we have a triangle in which
+<!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi><mo 
+class="MathClass-rel">=</mo><mn>9</mn><mn>0</mn><mo>&#176;</mo></math>, then
+<!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>9</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-rel">=</mo><mn>0</mn></math> so we get the
+familiar relationship <!--l. 49--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></math>.
+What this means is that in the larger mathematical sense, the Law of
+Cosines and the Pythagorean Theorem amount to pretty much the same
+thing.<span class="footnote-mark"><a id="fn2x2-bk" href="#fn2x2"><sup class="textsuperscript">2</sup></a></span><a 
+ id="x13-41006f2"></a>
+</p>
+   <div class="newtheorem">
+<!--l. 51--><p class="noindent" ><span class="head">
+                                                                     
+
+                                                                     
+<a 
+ id="x13-41007r1"></a>
+<span 
+class="cmbx-10x-x-109">Example 2.3.1.</span>  </span> Solve the following triangles. Give exact answers and
+decimal approximations (rounded to hundredths) and sketch the triangle.
+</p><!--l. 55--><p class="indent" >
+     </p><ol  class="enumerate1" >
+<li 
+  class="enumerate" id="x13-41009x1">
+     <!--l. 57--><p class="noindent" > <!--l. 57--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi><mo 
+class="MathClass-rel">=</mo><mn>5</mn><mn>0</mn><mo>&#176;</mo></math>,
+     <!--l. 57--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>
+     units, <!--l. 57--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn></math>
+     units
+     </p></li>
+<li 
+  class="enumerate" id="x13-41011x2">
+     <!--l. 59--><p class="noindent" > <!--l. 59--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mn>4</mn></math>
+     units, <!--l. 59--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>
+     units, <!--l. 59--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi><mo 
+class="MathClass-rel">=</mo><mn>5</mn></math>
+     units
+</p>
+     </li></ol>
+<!--l. 65--><p class="indent" >   <span 
+class="cmbx-10x-x-109">Solution.</span>
+</p><!--l. 67--><p class="indent" >
+     </p><ol  class="enumerate1" >
+<li 
+  class="enumerate" id="x13-41013x1">
+     <!--l. 69--><p class="noindent" >We are given the lengths of two sides,
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math> and
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn></math>, and the measure of
+     the included angle, <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi><mo 
+class="MathClass-rel">=</mo><mn>5</mn><mn>0</mn><mo>&#176;</mo></math>.
+     With no angle-side opposite pair to use, we apply the Law of Cosines. We get
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><msup><mrow 
+><mn>7</mn></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mn>2</mn></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>7</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> which
+     yields <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt><mo 
+class="MathClass-rel">≈</mo><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>9</mn><mn>2</mn></math>
+     units. In order to determine the measures of the remaining angles
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math> and
+                                                                     
+
+                                                                     
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi></math>,
+     we are forced to used the derived value for
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi></math>.
+     There are two ways to proceed at this point. We could use the Law
+     of Cosines again, or, since we have the angle-side opposite pair
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>
+     we could use the Law of Sines. The advantage to using the Law of
+     Cosines over the Law of Sines in cases like this is that unlike the sine
+     function, the cosine function distinguishes between acute and obtuse
+     angles. The cosine of an acute is positive, whereas the cosine of an
+     obtuse angle is negative. Since the sine of both acute and obtuse
+     angles are positive, the sine of an angle alone is not enough to
+     determine if the angle in question is acute or obtuse. Since both
+     authors of the textbook prefer the Law of Cosines, we proceed with
+     this method first. When using the Law of Cosines, it’s always best
+     to find the measure of the largest unknown angle first, since this
+     will give us the obtuse angle of the triangle if there is one. Since
+     the largest angle is opposite the longest side, we choose to find
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math> first. To that end,
+     we use the formula <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow 
+><mn>2</mn><mi 
+>b</mi><mi 
+>c</mi></mrow></mfrac></math>
+     and substitute <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>,
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></math> and
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn></math>. We
+     get<span class="footnote-mark"><a id="fn3x2-bk" href="#fn3x2"><sup class="textsuperscript">3</sup></a></span><a 
+ id="x13-41014f3"></a>
+     </p><table class="equation-star"><tr><td>
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>α</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>2</mn><mo 
+class="MathClass-bin">−</mo><mn>7</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></mrow></mfrac></math></td></tr></table>
+     <!--l. 69--><p class="noindent" >Since <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>
+     is an angle in a triangle, we know the radian measure of
+                                                                     
+
+                                                                     
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math> must lie
+     between <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>0</mn></math>
+     and <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>π</mi></math>
+     radians. This matches the range of the arccosine function, so we have
+     </p><table class="equation-star"><tr><td>
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mi 
+>α</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>2</mn><mo 
+class="MathClass-bin">−</mo><mn>7</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mspace width="0.17em" class="thinspace"/><mstyle 
+class="text"><mtext  >radians</mtext></mstyle><mspace width="0.17em" class="thinspace"/><mo 
+class="MathClass-rel">≈</mo><mn>1</mn><mn>1</mn><mn>4</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>9</mn><mn>9</mn><mo>&#176;</mo></math></td></tr></table>
+     <!--l. 69--><p class="noindent" >At this point, we could find <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi></math>
+     using <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>α</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>β</mi><mo 
+class="MathClass-rel">≈</mo><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-bin">−</mo><mn>1</mn><mn>1</mn><mn>4</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>9</mn><mn>9</mn><mo>&#176;</mo><mo 
+class="MathClass-bin">−</mo><mn>5</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>0</mn><mn>1</mn><mo>&#176;</mo></math>,
+     that is if we trust our approximation for <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>.
+     To minimize propagation of error, however, we could use the Law of
+     Cosines again,<span class="footnote-mark"><a id="fn4x2-bk" href="#fn4x2"><sup class="textsuperscript">4</sup></a></span><a 
+ id="x13-41015f4"></a>
+     in this case using <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow 
+><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi></mrow></mfrac></math>.
+     Plugging in <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>,
+     <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></math>
+     and <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn></math>,
+     we get <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>7</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>
+     radians <!--l. 69--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-rel">≈</mo><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>0</mn><mn>1</mn><mo>&#176;</mo></math>.
+     We sketch the triangle below.
+</p>
+     <div class="center" 
+>
+<!--l. 71--><p class="noindent" >
+</p><!--l. 74--><p class="noindent" ><div class="szfig"><img src="figs/11_3/11_3_002.svg" alt="figure" /></div>
+</p>
+</div>
+                                                                     
+
+                                                                     
+     <!--l. 78--><p class="noindent" >As we mentioned earlier, once we’ve determined
+     <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi></math>
+     it is possible to use the Law of Sines to find the remaining
+     angles. Here, however, we must proceed with caution as we are
+     in the ambiguous (ASS) case. It is advisable to first find the
+     <span 
+class="cmti-10x-x-109">smallest </span>of the unknown angles, since we are guaranteed it will be
+     acute.<span class="footnote-mark"><a id="fn5x2-bk" href="#fn5x2"><sup class="textsuperscript">5</sup></a></span><a 
+ id="x13-41016f5"></a> In this case,
+     we would find <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi></math> since
+     the side opposite <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi></math>
+     is smaller than the side opposite the other unknown angle,
+     <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi></math>. Using the angle-side
+     opposite pair <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>, we
+     get <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mfrac><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>5</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><msqrt><mrow><mn>5</mn><mn>3</mn><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mn>8</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>5</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></msqrt></mrow></mfrac></math>. The usual
+     calculations produces <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi><mo 
+class="MathClass-rel">≈</mo><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>0</mn><mn>1</mn><mo>&#176;</mo></math>
+     and <!--l. 78--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>β</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>γ</mi><mo 
+class="MathClass-rel">≈</mo><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-bin">−</mo><mn>5</mn><mn>0</mn><mo>&#176;</mo><mo 
+class="MathClass-bin">−</mo><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>0</mn><mn>1</mn><mo>&#176;</mo><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>1</mn><mn>4</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>9</mn><mn>9</mn><mo>&#176;</mo></math>.
+     </p></li>
+<li 
+  class="enumerate" id="x13-41018x2">
+     <!--l. 81--><p class="noindent" >Since all three sides and no angles are given, we are forced to use the Law
+     of Cosines. Following our discussion in the previous problem, we find
+     <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi></math>
+     first, since it is opposite the longest side,
+     <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi></math>. We
+     get <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow 
+><mn>2</mn><mi 
+>a</mi><mi 
+>c</mi></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></math>, so
+     we get <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>β</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>
+     radians <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-rel">≈</mo><mn>1</mn><mn>0</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>4</mn><mo>&#176;</mo></math>.
+     As in the previous problem, now that we have obtained an angle-side opposite
+     pair <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>β</mi><mo 
+class="MathClass-punc">,</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>,
+     we could proceed using the Law of Sines. The Law of Cosines, however,
+     offers us a rare opportunity to find the remaining angles using <span 
+class="cmti-10x-x-109">only </span>the
+     data given to us in the statement of the problem. Using this, we get
+     <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>5</mn></mrow><mrow 
+><mn>7</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> radians
+     <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-rel">≈</mo><mn>4</mn><mn>4</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>4</mn><mn>2</mn><mo>&#176;</mo></math> and
+     <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>α</mi><mo 
+class="MathClass-rel">=</mo><mi class="qopname">arccos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>2</mn><mn>9</mn></mrow><mrow 
+><mn>3</mn><mn>5</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> radians
+     <!--l. 81--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-rel">≈</mo><mn>3</mn><mn>4</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>0</mn><mn>5</mn><mo>&#176;</mo></math>.
+</p>
+     <div class="center" 
+>
+                                                                     
+
+                                                                     
+<!--l. 83--><p class="noindent" >
+</p><!--l. 85--><p class="noindent" ><div class="szfig"><img src="figs/11_3/11_3_003.svg" alt="figure" /></div>
+</p>
+</div>
+     </li></ol><!--l. 90--><p class="noindent" >                                                              □
+</p>
+   </div>
+<!--l. 91--><p class="indent" >
+</p><!--l. 93--><p class="indent" >   We note that, depending on how many decimal places are carried
+through successive calculations, and depending on which approach is
+used to solve the problem, the approximate answers you obtain may
+differ slightly from those the authors obtain in the Examples and the
+Exercises. A great example of this is number <a 
+href="#x13-41011x2">2<!--tex4ht:ref: locsss --></a> in Example <a 
+href="#x13-41007r1">2.3.1<!--tex4ht:ref: locex --></a>, where
+the <span 
+class="cmti-10x-x-109">approximate </span>values we record for the measures of the angles sum to
+<!--l. 93--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>8</mn><mn>0</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>0</mn><mn>1</mn><mo>&#176;</mo></math>,
+which is geometrically impossible. Next, we have an application of the Law of
+Cosines.
+</p>
+   <div class="newtheorem">
+<!--l. 95--><p class="noindent" ><span class="head">
+<a 
+ id="x13-41019r2"></a>
+<span 
+class="cmbx-10x-x-109">Example 2.3.2.</span>  </span> A researcher wishes to determine the width of a vernal
+pond as drawn below. From a point <!--l. 95--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>P</mi></math>,
+he finds the distance to the eastern-most point of the pond to be <!--l. 95--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>9</mn><mn>5</mn><mn>0</mn></math>
+feet, while the distance to the western-most point of the pond from <!--l. 95--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>P</mi></math>
+is <!--l. 95--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>0</mn><mn>0</mn><mn>0</mn></math>
+feet. If the angle between the two lines of sight is <!--l. 95--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>6</mn><mn>0</mn><mo>&#176;</mo></math>,
+find the width of the pond.
+</p>
+<div class="center" 
+>
+<!--l. 97--><p class="noindent" >
+</p><!--l. 99--><p class="noindent" ><div class="szfig"><img src="figs/11_3/11_3_004.svg" alt="figure" /></div>
+</p>
+</div>
+                                                                     
+
+                                                                     
+<!--l. 103--><p class="indent" >   <span 
+class="cmbx-10x-x-109">Solution. </span>We are given the lengths of two sides and the measure
+of an included angle, so we may apply the Law of Cosines to find the
+length of the missing side opposite the given angle. Calling this length
+<!--l. 103--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>w</mi></math> (for <span 
+class="cmti-10x-x-109">width</span>),
+we get <!--l. 103--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>w</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-rel">=</mo><mn>9</mn><mn>5</mn><msup><mrow 
+><mn>0</mn></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><mn>1</mn><mn>0</mn><mn>0</mn><msup><mrow 
+><mn>0</mn></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>9</mn><mn>5</mn><mn>0</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>1</mn><mn>0</mn><mn>0</mn><mn>0</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>6</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-rel">=</mo><mn>9</mn><mn>5</mn><mn>2</mn><mn>5</mn><mn>0</mn><mn>0</mn></math> from
+which we get <!--l. 103--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>w</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mn>9</mn><mn>5</mn><mn>2</mn><mn>5</mn><mn>0</mn><mn>0</mn></mrow></msqrt><mo 
+class="MathClass-rel">≈</mo><mn>9</mn><mn>7</mn><mn>6</mn></math>
+feet.                                                                                           □
+</p>
+   </div>
+<!--l. 105--><p class="indent" >
+</p><!--l. 107--><p class="indent" >   In Section <a 
+href="bookse2-2.html#x12-3800011.2">2.2<!--tex4ht:ref: LawofSines --></a>, we used the proof of the Law of Sines to develop Theorem
+<a 
+href="bookse2-2.html#x12-38044r4">2.4<!--tex4ht:ref: areaformulasine --></a> as an alternate formula for the area enclosed by a triangle. In this
+section, we use the Law of Cosines to derive another such formula - Heron’s
+Formula.
+</p><!--l. 119--><p class="indent" >   <div class="resultbox isthm"><div class="bbm">
+</p>
+   <div class="newtheorem">
+<!--l. 119--><p class="noindent" ><span class="head">
+<a 
+ id="x13-41020r6"></a>
+<span 
+class="cmbx-10x-x-109">Theorem 2.6.</span>  </span> <a 
+ id="dx13-41021"></a><span 
+class="cmbx-10x-x-109">Heron’s Formula: </span>Suppose <!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi></math>,
+<!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi></math>
+and <!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi></math>
+denote the lengths of the three sides of a triangle. Let <!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>s</mi></math>
+be the semiperimeter of the triangle, that is, let <!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>s</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>.
+Then the area <!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi></math>
+enclosed by the triangle is given by
+</p>
+   <table class="equation-star"><tr><td>
+                                                                     
+
+                                                                     
+<!--l. 119--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mi 
+>A</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mi 
+>s</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow></msqrt></math></td></tr></table>
+   </div>
+<!--l. 119--><p class="indent" >
+</p><!--l. 119--><p class="indent" >   </div></div>
+</p><!--l. 123--><p class="indent" >   We prove Theorem <a 
+href="#x13-41020r6">2.6<!--tex4ht:ref: HeronsFormula --></a> using Theorem <a 
+href="bookse2-2.html#x12-38044r4">2.4<!--tex4ht:ref: areaformulasine --></a>. Using the convention that the angle
+<!--l. 123--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>γ</mi></math> is opposite
+the side <!--l. 123--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi></math>, we
+have <!--l. 123--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mi 
+>a</mi><mi 
+>b</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math> from
+Theorem <a 
+href="bookse2-2.html#x12-38044r4">2.4<!--tex4ht:ref: areaformulasine --></a>. In order to simplify computations, we start by manipulating the expression
+for <!--l. 123--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>A</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></math>.
+</p>
+   <table class="equation-star"><tr><td>
+<!--l. 127--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mtable  align="axis" style=""  
+equalrows="false" columnlines="none none none" equalcolumns="false" class="array"><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>A</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi 
+>a</mi><mi 
+>b</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>1</mn><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mtd><mtd 
+class="array"  columnalign="right"><mstyle 
+class="text"><mtext  >since </mtext><mstyle 
+class="math"><msup><mrow 
+><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mstyle><mtext  >.</mtext></mstyle></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd></mtr><!--rclr--></mtable></math></td></tr></table>
+<!--l. 133--><p class="indent" >   The Law of Cosines tells us <!--l. 133--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow 
+><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi></mrow></mfrac></math>,
+so substituting this into our equation for
+<!--l. 133--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>A</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></math>
+gives
+</p>
+                                                                     
+
+                                                                     
+   <table class="equation-star"><tr><td>
+<!--l. 135--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mtable  align="axis" style=""  
+equalrows="false" columnlines="none none none" equalcolumns="false" class="array"><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>A</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>1</mn><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>γ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mtd><mtd 
+class="array"  columnalign="right"><mstyle 
+class="text"><mtext  >                       </mtext></mstyle></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mn>1</mn><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mn>1</mn><mo 
+class="MathClass-bin">−</mo><mfrac><mrow><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mfrac><mrow><mn>4</mn><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>4</mn><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mn>4</mn><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-bin">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"><mstyle 
+class="text"><mtext  >difference of squares.</mtext></mstyle></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd></mtr><!--rclr--></mtable></math></td></tr></table>
+   <table class="equation-star"><tr><td>
+                                                                     
+
+                                                                     
+<!--l. 153--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mtable  align="axis" style=""  
+equalrows="false" columnlines="none none none" equalcolumns="false" class="array"><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>A</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><msup><mrow 
+><mi 
+>a</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mi 
+>a</mi><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><msup><mrow 
+><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mrow 
+><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
+><mn>2</mn></mrow></msup 
+><mo 
+class="MathClass-bin">−</mo><msup><mrow 
+><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"><mstyle 
+class="text"><mtext  >perfect square trinomials.</mtext></mstyle></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">+</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"><mstyle 
+class="text"><mtext  >difference of squares.</mtext></mstyle></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>1</mn><mn>6</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">⋅</mo><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">⋅</mo><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">⋅</mo><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd></mtr><!--rclr--></mtable></math></td></tr></table>
+<!--l. 167--><p class="indent" >   At this stage, we recognize the last factor as the semiperimeter,
+<!--l. 167--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>s</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math>. To
+complete the proof, we note that
+</p>
+   <table class="equation-star"><tr><td>
+<!--l. 169--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mn>2</mn><mi 
+>a</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi></mrow><mrow><mn>2</mn></mrow></mfrac></math></td></tr></table>
+<!--l. 171--><p class="indent" >   Similarly, we find <!--l. 171--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math>
+and <!--l. 171--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math>.
+Hence, we get
+</p>
+   <table class="equation-star"><tr><td>
+                                                                     
+
+                                                                     
+<!--l. 173--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="block" class="equation"><mtable  align="axis" style=""  
+equalrows="false" columnlines="none none none" equalcolumns="false" class="array"><mtr><mtd 
+class="array"  columnalign="right"><msup><mrow 
+><mi 
+>A</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">⋅</mo><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">⋅</mo><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">⋅</mo><mfrac><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>a</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>b</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow><mrow><mn>2</mn></mrow></mfrac></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd><mtd 
+class="array"  columnalign="center"><mo 
+class="MathClass-rel">=</mo></mtd><mtd 
+class="array"  columnalign="left"><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mi 
+>s</mi></mtd><mtd 
+class="array"  columnalign="right"></mtd></mtr><mtr 
+class="vspace" style="font-size:10.0pt"><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd><mtd 
+></mtd></mtr><mtr><mtd 
+class="array"  columnalign="right"></mtd></mtr><!--rclr--></mtable></math></td></tr></table>
+<!--l. 181--><p class="indent" >   so that <!--l. 181--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mi 
+>s</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow></msqrt></math>
+as required.
+</p><!--l. 185--><p class="indent" >   We close with an example of Heron’s Formula.
+</p>
+   <div class="newtheorem">
+<!--l. 187--><p class="noindent" ><span class="head">
+<a 
+ id="x13-41022r3"></a>
+<span 
+class="cmbx-10x-x-109">Example 2.3.3.</span>  </span> Find the area enclosed of the triangle in Example <a 
+href="#x13-41007r1">2.3.1<!--tex4ht:ref: locex --></a>
+number <a 
+href="#x13-41011x2">2<!--tex4ht:ref: locsss --></a>.
+</p><!--l. 191--><p class="indent" >   <span 
+class="cmbx-10x-x-109">Solution. </span>We are given <!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>a</mi><mo 
+class="MathClass-rel">=</mo><mn>4</mn></math>,
+<!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>b</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn></math>
+and <!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>c</mi><mo 
+class="MathClass-rel">=</mo><mn>5</mn></math>.
+Using these values, we find <!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>s</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>4</mn><mo 
+class="MathClass-bin">+</mo><mn>7</mn><mo 
+class="MathClass-bin">+</mo><mn>5</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>8</mn></math>,
+<!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>8</mn><mo 
+class="MathClass-bin">−</mo><mn>4</mn><mo 
+class="MathClass-rel">=</mo><mn>4</mn></math>,
+<!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>8</mn><mo 
+class="MathClass-bin">−</mo><mn>7</mn><mo 
+class="MathClass-rel">=</mo><mn>1</mn></math>
+and <!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>8</mn><mo 
+class="MathClass-bin">−</mo><mn>5</mn><mo 
+class="MathClass-rel">=</mo><mn>3</mn></math>.
+Using Heron’s Formula, we get <!--l. 191--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mi 
+>s</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>a</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>b</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>s</mi><mo 
+class="MathClass-bin">−</mo><mi 
+>c</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow></msqrt><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>8</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>4</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>1</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>3</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></mrow></msqrt><mo 
+class="MathClass-rel">=</mo><msqrt><mrow><mn>9</mn><mn>6</mn></mrow></msqrt><mo 
+class="MathClass-rel">=</mo><mn>4</mn><msqrt><mrow><mn>6</mn></mrow></msqrt><mo 
+class="MathClass-rel">≈</mo><mn>9</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>8</mn><mn>0</mn></math>
+square units.                                                                                □
+</p>
+   </div>
+<!--l. 193--><p class="indent" >
+</p><!--l. 195--><p class="indent" >
+                                                                     
+
+                                                                     
+</p>
+   <div class="footnotes"><!--l. 9--><p class="indent" >     <span class="footnote-mark"><a id="fn1x2" href="#fn1x2-bk"><sup class="textsuperscript">1</sup></a></span><span 
+class="cmr-9">Here, ‘Side-Angle-Side’ means that we are given two sides and the ‘included’ angle -</span>
+<span 
+class="cmr-9">that is, the given angle is adjacent to both of the given sides.</span></p>
+<!--l. 49--><p class="indent" >      <span class="footnote-mark"><a id="fn2x2" href="#fn2x2-bk"><sup class="textsuperscript">2</sup></a></span><span 
+class="cmr-9">This shouldn’t come as too much of a shock. All of the theorems in Trigonometry can</span>
+<span 
+class="cmr-9">ultimately be traced back to the definition of the circular functions along with the distance</span>
+<span 
+class="cmr-9">formula and hence, the Pythagorean Theorem.</span></p>
+<!--l. 69--><p class="noindent" ><span class="footnote-mark"><a id="fn3x2" href="#fn3x2-bk"><sup class="textsuperscript">3</sup></a></span><span 
+class="cmr-9">after simplifying </span><span 
+class="cmr-9">…</span></p>
+<!--l. 69--><p class="noindent" ><span class="footnote-mark"><a id="fn4x2" href="#fn4x2-bk"><sup class="textsuperscript">4</sup></a></span><span 
+class="cmr-9">Your instructor will let you know which procedure to use. It all boils down to how</span>
+<span 
+class="cmr-9">much you trust your calculator.</span></p>
+<!--l. 78--><p class="noindent" ><span class="footnote-mark"><a id="fn5x2" href="#fn5x2-bk"><sup class="textsuperscript">5</sup></a></span><span 
+class="cmr-9">There can only be one </span><span 
+class="cmti-9">obtuse </span><span 
+class="cmr-9">angle in the triangle, and if there is one, it must be the</span>
+<span 
+class="cmr-9">largest.</span></p>
+</div>
+
+<!--l. 54--><p class="indent" >   <a 
+ id="tailbookse10.html"></a>  </p> 
+<script>(function(){function m(){var n=document.querySelector(".topnav");if(!n)return;document.documentElement.style.setProperty("--navh",n.getBoundingClientRect().height+"px");}m();addEventListener("resize",m);addEventListener("load",m);})();</script>
+</body> 
+</html>

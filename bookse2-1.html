@@ -1,1649 +1,1156 @@
 <!DOCTYPE html> 
 <html lang="en-US" xml:lang="en-US" > 
-<head><title>1.2.1 Beyond the Unit Circle</title> 
+<head><title>Applications of Sinusoids</title> 
 <meta  charset="utf-8" /> 
 <meta name="generator" content="TeX4ht (https://tug.org/tex4ht/)" /> 
 <meta name="viewport" content="width=device-width,initial-scale=1" /> 
 <link rel="stylesheet" type="text/css" href="book.css?v=b63e2fd5" />
-<link rel="stylesheet" type="text/css" href="sztrig.css?v=e5d74981" /> 
+<link rel="stylesheet" type="text/css" href="sztrig.css?v=5f69b751" /> 
 <meta name="src" content="book.tex" /> 
 </head><body 
 >
-<div class="topnav"><p class="chapnav"><a href="index.html">College Trigonometry</a><span class="sep">·</span><a href="bookch1.html">Chapter&nbsp;1</a><span class="sep">·</span><a href="bookse2.html">1.2</a><span class="sep">·</span><span class="here">1.2.1</span><span class="sep">·</span><a href="bookse2-ex.html">Exercises and Answers</a><span class="sep">·</span><a href="bookli1.html">Index</a></p></div><h4 class="subsectionHead"><span class="titlemark">1.2.1   </span> <a 
- id="x4-700010.2.1"></a>Beyond the Unit Circle</h4>
-<!--l. 517--><p class="noindent" >We began the section with a quest to describe the position of a
-particle experiencing circular motion. In defining the cosine and sine
-functions, we assigned to each angle a position on the <span 
-class="cmti-10x-x-109">Unit </span>Circle.
-In this subsection, we broaden our scope to include circles of radius
-<!--l. 517--><math 
+<div class="topnav"><p class="chapnav"><a href="index.html">College Trigonometry</a><span class="sep">·</span><a href="bookch2.html">Chapter&nbsp;2</a><span class="sep">·</span><a href="bookse2-1-1.html">2.1.1</a><span class="sep">·</span><a href="bookse2-1-ex.html">Exercises and Answers</a><span class="sep">·</span><a href="bookse1-7.html">prev</a><span class="sep">·</span><a href="bookse2-2.html">next</a><span class="sep">·</span><a href="bookli1.html">Index</a></p></div>
+   <h3 class="sectionHead"><span class="titlemark">2.1   </span> <a 
+ id="x11-3400011.1"></a>Applications of Sinusoids</h3>
+<!--l. 9--><p class="noindent" >In the same way exponential functions can be used to model a wide variety of phenomena
+in nature,<span class="footnote-mark"><a id="fn1x2-bk" href="#fn1x2"><sup class="textsuperscript">1</sup></a></span><a 
+ id="x11-34001f1"></a>
+the cosine and sine functions can be used to model their fair share
+of natural behaviors. In section <a 
+href="bookse1-5.html#x7-1700010.5">1.5<!--tex4ht:ref: TrigGraphs --></a>, we introduced the concept of
+a sinusoid as a function which can be written either in the form
+<!--l. 9--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>C</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mi 
+>A</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>ω</mi><mi 
+>x</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>ϕ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>B</mi></math> for
+<!--l. 9--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ω</mi><mo 
+class="MathClass-rel">&#x003E;</mo><mn>0</mn></math> or equivalently,
+in the form <!--l. 9--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>S</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>x</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mi 
+>A</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>ω</mi><mi 
+>x</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>ϕ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>B</mi></math>
+for <!--l. 9--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ω</mi><mo 
+class="MathClass-rel">&#x003E;</mo><mn>0</mn></math>.
+At the time, we remained undecided as to which form we preferred, but the time
+for such indecision is over. For clarity of exposition we focus on the sine
+function<span class="footnote-mark"><a id="fn2x2-bk" href="#fn2x2"><sup class="textsuperscript">2</sup></a></span><a 
+ id="x11-34002f2"></a>
+in this section and switch to the independent variable
+<!--l. 9--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>, since
+the applications in this section are time-dependent. We reintroduce and
+summarize all of the important facts and definitions about this form of the
+sinusoid below.
+</p><!--l. 34--><p class="indent" >   <div class="resultbox panelbox"><div class="bbm">
+</p><!--l. 34--><p class="indent" >   <a 
+ id="likesection.12"></a><a 
+ id="x11-34003x12"></a>
+</p>
+   <div  
+class="centerline"><span 
+class="cmbx-10x-x-109">Properties ofthe Sinusoid </span><!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>S</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mi 
+>A</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>ω</mi><mi 
+>t</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>ϕ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>B</mi></math> </div>
+<a 
+ id="dx11-34004"></a>
+     <ul class="itemize1">
+     <li class="itemize">
+     <!--l. 34--><p class="noindent" >The <span 
+class="cmbx-10x-x-109">amplitude</span><a 
+ id="dx11-34005"></a><a 
+ id="dx11-34006"></a> is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-rel">|</mo><mi 
+>A</mi><mo 
+class="MathClass-rel">|</mo></math>
+     </p></li>
+     <li class="itemize">
+     <!--l. 34--><p class="noindent" >The <span 
+class="cmbx-10x-x-109">angular frequency</span><a 
+ id="dx11-34007"></a><a 
+ id="dx11-34008"></a> is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ω</mi></math>
+     and the <span 
+class="cmbx-10x-x-109">ordinary frequency</span><a 
+ id="dx11-34009"></a><a 
+ id="dx11-34010"></a> is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>f</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><mi 
+>ω</mi></mrow><mrow><mn>2</mn><mi 
+>π</mi></mrow></mfrac></math>
+     </p></li>
+     <li class="itemize">
+                                                                     
+
+                                                                     
+     <!--l. 34--><p class="noindent" >The <span 
+class="cmbx-10x-x-109">period</span><a 
+ id="dx11-34011"></a><a 
+ id="dx11-34012"></a> is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>T</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi 
+>f</mi></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow><mn>2</mn><mi 
+>π</mi></mrow><mrow><mi 
+>ω</mi></mrow></mfrac></math>
+     </p></li>
+     <li class="itemize">
+     <!--l. 34--><p class="noindent" >The <span 
+class="cmbx-10x-x-109">phase</span><a 
+ id="dx11-34013"></a><a 
+ id="dx11-34014"></a> is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ϕ</mi></math>
+     and the <span 
+class="cmbx-10x-x-109">phase shift</span><a 
+ id="dx11-34015"></a><a 
+ id="dx11-34016"></a> is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mfrac><mrow><mi 
+>ϕ</mi></mrow><mrow><mi 
+>ω</mi></mrow></mfrac></math>
+     </p></li>
+     <li class="itemize">
+     <!--l. 34--><p class="noindent" >The <span 
+class="cmbx-10x-x-109">vertical shift</span><a 
+ id="dx11-34017"></a><a 
+ id="dx11-34018"></a> or <span 
+class="cmbx-10x-x-109">baseline </span>is <!--l. 34--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi></math>
+</p>
+     </li></ul>
+<!--l. 34--><p class="indent" >   </div></div>
+</p><!--l. 38--><p class="indent" >   Along with knowing these formulas, it is helpful to remember what these
+quantities mean in context. The amplitude measures the maximum displacement
+of the sine wave from its baseline (determined by the vertical shift), the period is
+the length of time it takes to complete one cycle of the sinusoid, the angular
+frequency tells how many cycles are completed over an interval of length
+<!--l. 38--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>2</mn><mi 
+>π</mi></math>, and the
+ordinary frequency measures how many cycles occur per unit of time. The phase indicates
+what angle <!--l. 38--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ϕ</mi></math>
+corresponds to <!--l. 38--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>0</mn></math>,
+and the phase shift represents how much of a ‘head start’ the sinusoid has over
+the un-shifted sine function. The figure below is repeated from Section
+<a 
+href="bookse1-5.html#x7-1700010.5">1.5<!--tex4ht:ref: TrigGraphs --></a>.
+</p>
+<div class="center" 
+>
+<!--l. 40--><p class="noindent" >
+</p><!--l. 41--><p class="noindent" ><a 
+ id="likesection.13"></a><a 
+ id="x11-34019x13"></a><a 
+ id="dx11-34020"></a>
+</p><!--l. 43--><p class="noindent" ><div class="szfig"><img src="figs/11_1/11_1_001.svg" alt="figure" /></div>
+</p>
+</div>
+<!--l. 48--><p class="indent" >   In Section <a 
+href="bookse1-1-1.html#x3-300010.1.1">1.1.1<!--tex4ht:ref: circularmotion --></a>, we introduced the concept of circular motion and in Section
+<a 
+href="bookse1-2-1.html#x4-700010.2.1">1.2.1<!--tex4ht:ref: cosinesinebeyond --></a>, we developed formulas for circular motion. Our first foray into sinusoidal
+motion puts these notions to good use.
+                                                                     
+
+                                                                     
+</p>
+   <div class="newtheorem">
+<!--l. 50--><p class="noindent" ><span class="head">
+<a 
+ id="x11-34021r1"></a>
+<span 
+class="cmbx-10x-x-109">Example 2.1.1.</span>  </span>  Recall  from  Exercise  <a 
+href="bookse1-1-ex.html#x3-4110x6">55<!--tex4ht:ref: giantwheelmotion --></a>  in  Section  <a 
+href="bookse1-1.html#x3-200010.1">1.1<!--tex4ht:ref: Angles --></a>  that  The
+Giant   Wheel   at   Cedar   Point   is   a   circle   with   diameter   128   feet
+which   sits   on   an   8   foot   tall   platform   making   its   overall   height
+136  feet.  It  completes  two  revolutions  in  2  minutes  and  7  seconds.
+Assuming   that   the   riders   are   at   the   edge   of   the   circle,   find   a
+sinusoid  which  describes  the  height  of  the  passengers  above  the  ground
+<!--l. 50--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math>
+seconds after they pass the point on the wheel closest to the ground.
+</p><!--l. 52--><p class="indent" >   <span 
+class="cmbx-10x-x-109">Solution. </span>We sketch the problem situation below and assume a counter-clockwise
+rotation.<span class="footnote-mark"><a id="fn3x2-bk" href="#fn3x2"><sup class="textsuperscript">3</sup></a></span><a 
+ id="x11-34022f3"></a>
+</p>
+<div class="center" 
+>
+<!--l. 54--><p class="noindent" >
+</p><!--l. 55--><p class="noindent" ><div class="szfig"><img src="figs/11_1/11_1_002.svg" alt="figure" /></div>
+</p>
+</div>
+<!--l. 58--><p class="indent" >   We know from the equations given on page <a 
+href="bookse1-2-1.html#x4-7014r3">92<!--tex4ht:ref: equationsforcircularmotion --></a> in Section <a 
+href="bookse1-2-1.html#x4-700010.2.1">1.2.1<!--tex4ht:ref: cosinesinebeyond --></a> that the
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>y</mi></math>-coordinate
+for counter-clockwise motion on a circle of radius
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >r</mi></math>
-centered at the origin. Consider for the moment the <span 
-class="cmti-10x-x-109">acute </span>angle
-<!--l. 517--><math 
+centered at the origin with constant angular velocity (frequency)
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->𝜃</mi></math> drawn below in standard
-position. Let <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->x</mi><mo 
-class="MathClass-punc">,</mo><mi 
->y</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> be the point
-on the terminal side of <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-which lies on the circle <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-rel">=</mo><msup><mrow 
-><mi 
->r</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></math>,
-and let <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->P</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-><mo 
-class="MathClass-punc">,</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-><mo 
-class="MathClass-close" stretchy="false">)</mo></math> be the point
-on the terminal side of <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-which lies on the Unit Circle. Now consider dropping perpendiculars from
-<!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->P</mi></math> and
-<!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi></math> to create two right
-triangles, <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi mathvariant="normal">Δ</mi><mi 
->O</mi><mi 
->P</mi><mi 
->A</mi></math> and
-<!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi mathvariant="normal">Δ</mi><mi 
->O</mi><mi 
->Q</mi><mi 
->B</mi></math>. These triangles
-are similar,<span class="footnote-mark"><a id="fn10x1-bk" href="#fn10x1"><sup class="textsuperscript">10</sup></a></span><a 
- id="x4-7001f10"></a> thus
-it follows that <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mfrac><mrow 
-><mi 
->x</mi></mrow><mrow 
-><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->r</mi></mrow><mrow 
-><mn>1</mn></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi></math>, so
-<!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-></math> and, similarly,
-we find <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-></math>. Since,
-by definition, <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-><mo 
-class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mi 
->′</mi></mrow></msup 
-><mo 
-class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>, we get the
-coordinates of <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi></math>
-to be <!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> and
-<!--l. 517--><math 
+>ω</mi></math> is given
+by <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >y</mi><mo 
 class="MathClass-rel">=</mo><mi 
 >r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
 class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>. By reflecting these
-points through the <!--l. 517--><math 
+>ω</mi><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>. Here,
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->x</mi></math>-axis,
-<!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi></math>-axis
-and origin, we obtain the result for all non-quadrantal angles
-<!--l. 517--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>, and
-we leave it to the reader to verify these formulas hold for the quadrantal
-                                                                     
-
-                                                                     
-angles.
-</p>
-   <div class="tabular"> <table id="TBL-39" class="tabular" 
- 
-><colgroup id="TBL-39-1g"><col 
-id="TBL-39-1" /><col 
-id="TBL-39-2" /></colgroup><tr  
- style="vertical-align:baseline;" id="TBL-39-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-39-1-1"  
-class="td11"> <div class="szfig"><img src="figs/10_2/10_2_037.svg" alt="figure" /></div> </td><td  style="text-align:center; white-space:nowrap;" id="TBL-39-1-2"  
-class="td11">        <div class="szfig"><img src="figs/10_2/10_2_038.svg" alt="figure" /></div>  </td> </tr></table>
-</div>
-<!--l. 531--><p class="indent" >   Not only can we describe the coordinates of
-<!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi></math> in terms
-of <!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> and
-<!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> but since the radius
-of the circle is <!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->r</mi><mo 
-class="MathClass-rel">=</mo><msqrt><mrow><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></mrow></msqrt></math>, we
-can also express <!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> in terms of
-the coordinates of <!--l. 531--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi></math>.
-These results are summarized in the following theorem.
-</p><!--l. 541--><p class="indent" >   <div class="resultbox isthm"><div class="bbm">
-</p>
-   <div class="newtheorem">
-<!--l. 541--><p class="noindent" ><span class="head">
-<a 
- id="x4-7002r3"></a>
-<span 
-class="cmbx-10x-x-109">Theorem 1.3.</span>  </span> If <!--l. 541--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->x</mi><mo 
-class="MathClass-punc">,</mo><mi 
->y</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-is the point on the terminal side of an angle <!--l. 541--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>,
-plotted in standard position, which lies on the circle <!--l. 541--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-rel">=</mo><msup><mrow 
-><mi 
->r</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></math>
-then <!--l. 541--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 541--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-Moreover, <a 
- id="dx4-7003"></a><a 
- id="dx4-7004"></a>
-</p>
-   <table class="equation-star"><tr><td>
-<!--l. 541--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="block" class="equation"><mtable  align="axis" style=""  
-equalrows="false" columnlines="none none" equalcolumns="false" class="array"><mtr><mtd 
-class="array"  columnalign="center"><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow><mi 
->x</mi></mrow><mrow><mi 
->r</mi></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow><mi 
->x</mi></mrow><mrow><msqrt><mrow><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></mrow></msqrt></mrow></mfrac></mtd><mtd 
-class="array"  columnalign="center"><mstyle 
-class="text"><mtext  >and</mtext></mstyle></mtd><mtd 
-class="array"  columnalign="center"><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow><mi 
->y</mi></mrow><mrow><mi 
->r</mi></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow><mi 
->y</mi></mrow><mrow><msqrt><mrow><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></mrow></msqrt></mrow></mfrac></mtd></mtr><mtr><mtd 
-class="array"  columnalign="center"></mtd></mtr><!--ccc--></mtable></math></td></tr></table>
-                                                                     
-
-                                                                     
-   </div>
-<!--l. 541--><p class="indent" >
-</div></div>
-</p><!--l. 544--><p class="indent" >   Note that in the case of the Unit Circle we have
-<!--l. 544--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->r</mi><mo 
-class="MathClass-rel">=</mo><msqrt><mrow><msup><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></mrow></msqrt><mo 
-class="MathClass-rel">=</mo><mn>1</mn></math>, so Theorem <a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a> reduces
-to our definitions of <!--l. 544--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 544--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-</p>
-   <div class="newtheorem">
-<!--l. 546--><p class="noindent" ><span class="head">
-<a 
- id="x4-7005r6"></a>
-<span 
-class="cmbx-10x-x-109">Example 1.2.6.</span>  </span> <!--l. 546--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
-></mi></math>
-     </p><ol  class="enumerate1" >
-<li 
-  class="enumerate" id="x4-7007x1">
-     <!--l. 549--><p class="noindent" >Suppose that the terminal side of an angle <!--l. 549--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>,
-     when plotted in standard position, contains the point <!--l. 549--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mn>4</mn><mo 
-class="MathClass-punc">,</mo><mo 
-class="MathClass-bin">−</mo><mn>2</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-     Find <!--l. 549--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-     and <!--l. 549--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-     </p></li>
-<li 
-  class="enumerate" id="x4-7009x2">
-     <!--l. 551--><p class="noindent" >In Example <a 
-href="bookse1-1.html#x3-3011r5">1.1.5<!--tex4ht:ref: EarthRotationEx --></a> in Section <a 
-href="bookse1.html#x3-200010.1">1.1<!--tex4ht:ref: Angles --></a>, we approximated the radius of the
-     earth at <!--l. 551--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>4</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>6</mn><mn>2</mn><mn>8</mn><mo>&#176;</mo></math>
-     north latitude to be <!--l. 551--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>2</mn><mn>9</mn><mn>6</mn><mn>0</mn></math>
-     miles. Justify this approximation if the radius of the Earth at the
-     Equator is approximately <!--l. 551--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>3</mn><mn>9</mn><mn>6</mn><mn>0</mn></math>
-     miles.
-</p>
-     </li></ol>
-<!--l. 555--><p class="indent" >   <span 
-class="cmbx-10x-x-109">Solution.</span>
-</p><!--l. 557--><p class="indent" >
-     </p><ol  class="enumerate1" >
-                                                                     
-
-                                                                     
-<li 
-  class="enumerate" id="x4-7011x1">
-     <!--l. 559--><p class="noindent" >Using Theorem <a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a> with <!--l. 559--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mn>4</mn></math>
-     and <!--l. 559--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi><mo 
-class="MathClass-rel">=</mo><mo 
-class="MathClass-bin">−</mo><mn>2</mn></math>,
-     we find <!--l. 559--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->r</mi><mo 
-class="MathClass-rel">=</mo><msqrt><mrow><msup><mrow 
-><mo 
-class="MathClass-open" stretchy="false">(</mo><mn>4</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mo 
-class="MathClass-open" stretchy="false">(</mo><mo 
-class="MathClass-bin">−</mo><mn>2</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></mrow></msqrt><mo 
-class="MathClass-rel">=</mo><msqrt><mrow><mn>2</mn><mn>0</mn></mrow></msqrt><mo 
-class="MathClass-rel">=</mo><mn>2</mn><msqrt><mrow><mn>5</mn></mrow></msqrt></math>
-     so that <!--l. 559--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->x</mi></mrow><mrow 
-><mi 
->r</mi></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>4</mn></mrow><mrow 
-><mn>2</mn><msqrt><mrow><mn>5</mn></mrow></msqrt></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>2</mn><msqrt><mrow><mn>5</mn></mrow></msqrt></mrow><mrow 
-><mn>5</mn></mrow></mfrac></math>
-     and <!--l. 559--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->y</mi></mrow><mrow 
-><mi 
->r</mi></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mo 
-class="MathClass-bin">−</mo><mn>2</mn></mrow><mrow 
-><mn>2</mn><msqrt><mrow><mn>5</mn></mrow></msqrt></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mo 
-class="MathClass-bin">−</mo><mfrac><mrow 
-><msqrt><mrow><mn>5</mn></mrow></msqrt></mrow><mrow 
-><mn>5</mn></mrow></mfrac></math>.
-     </p></li>
-<li 
-  class="enumerate" id="x4-7013x2">
-     <!--l. 561--><p class="noindent" >Assuming the Earth is a sphere, a cross-section through the poles
-     produces a circle of radius <!--l. 561--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>3</mn><mn>9</mn><mn>6</mn><mn>0</mn></math>
-     miles. Viewing the Equator as the <!--l. 561--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi></math>-axis,
-     the value we seek is the <!--l. 561--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi></math>-coordinate
-     of the point <!--l. 561--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->x</mi><mo 
-class="MathClass-punc">,</mo><mi 
->y</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-     indicated in the figure below.
-</p>
-     <div class="tabular"> <table id="TBL-41" class="tabular" 
- 
-><colgroup id="TBL-41-1g"><col 
-id="TBL-41-1" /><col 
-id="TBL-41-2" /></colgroup><tr  
- style="vertical-align:baseline;" id="TBL-41-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-41-1-1"  
-class="td11"> <div class="szfig"><img src="figs/10_2/10_2_039.svg" alt="figure" /></div> </td><td  style="text-align:center; white-space:nowrap;" id="TBL-41-1-2"  
-class="td11">         <div class="szfig"><img src="figs/10_2/10_2_040.svg" alt="figure" /></div>  </td></tr></table>
-     </div>
-     <!--l. 570--><p class="noindent" >Using Theorem <a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a>, we get <!--l. 570--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mn>3</mn><mn>9</mn><mn>6</mn><mn>0</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>4</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>6</mn><mn>2</mn><mn>8</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>.
-     Using a calculator in ‘degree’ mode, we find
-     <!--l. 570--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>3</mn><mn>9</mn><mn>6</mn><mn>0</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>4</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>6</mn><mn>2</mn><mn>8</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
-class="MathClass-rel">≈</mo><mn>2</mn><mn>9</mn><mn>6</mn><mn>0</mn></math>.
-     Hence, the radius of the Earth at North Latitude
-     <!--l. 570--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>4</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>6</mn><mn>2</mn><mn>8</mn><mo>&#176;</mo></math> is
-     approximately <!--l. 570--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>2</mn><mn>9</mn><mn>6</mn><mn>0</mn></math>
-     miles.
-</p>
-     <div class="center" 
->
-<!--l. 572--><p class="noindent" >
-</p>
-<div class="tabular"> <table id="TBL-42" class="tabular" 
- 
-><colgroup id="TBL-42-1g"><col 
-id="TBL-42-1" /><col 
-id="TBL-42-2" /></colgroup><tr  
- style="vertical-align:baseline;" id="TBL-42-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-42-1-1"  
-class="td11"> <img 
-src="./IntroTrigGraphics/UnitCircle01.jpg" alt="PIC"  
-width="144" height="144"  />  </td><td  style="text-align:center; white-space:nowrap;" id="TBL-42-1-2"  
-class="td11">                     <img 
-src="./IntroTrigGraphics/UnitCircle02.jpg" alt="PIC"  
-width="144" height="144"  />  </td></tr><tr  
- style="vertical-align:baseline;" id="TBL-42-2-"><td  style="text-align:center; white-space:nowrap;" id="TBL-42-2-1"  
-class="td11"> </td>
-</tr></table>
-</div>
-</div>     <!--l. 585--><p class="noindent" >                                                         □
-</p>
-     </li></ol>
-                                                                     
-
-                                                                     
-   </div>
-<!--l. 589--><p class="indent" >
-</p><!--l. 591--><p class="indent" >   Theorem <a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a> gives us what we need to describe the
-position of an object traveling in a circular path of radius
-<!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->r</mi></math> with constant
-angular velocity <!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->ω</mi></math>.
-Suppose that at time <!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math>,
-the object has swept out an angle measuring
-<!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-radians. If we assume that the object is at the point
-<!--l. 591--><math 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>0</mn></math> corresponds
+to the point <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mo 
 class="MathClass-open" stretchy="false">(</mo><mi 
 >r</mi><mo 
 class="MathClass-punc">,</mo><mn>0</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></math> when
-<!--l. 591--><math 
+class="MathClass-close" stretchy="false">)</mo></math>
+so that <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->t</mi><mo 
-class="MathClass-rel">=</mo><mn>0</mn></math>, the angle
-<!--l. 591--><math 
+>𝜃</mi></math>,
+the angle measuring the amount of rotation, is in standard position.
+In our case, the diameter of the wheel is 128 feet, so the radius is
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->𝜃</mi></math> is in standard
-position. By definition, <!--l. 591--><math 
+>r</mi><mo 
+class="MathClass-rel">=</mo><mn>6</mn><mn>4</mn></math> feet.
+Since the wheel completes two revolutions in 2 minutes and 7 seconds (which is
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>2</mn><mn>7</mn></math> seconds) the period
+                                                                     
+
+                                                                     
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>T</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-open" stretchy="false">(</mo><mn>1</mn><mn>2</mn><mn>7</mn><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math> seconds. Hence, the
+angular frequency is <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >ω</mi><mo 
 class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>2</mn><mi 
+>π</mi></mrow><mrow 
 ><mi 
->𝜃</mi></mrow><mrow 
-><mi 
->t</mi></mrow></mfrac></math>
-which we rewrite as <!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi><mo 
-class="MathClass-rel">=</mo><mi 
->ω</mi><mi 
->t</mi></math>.
-According to Theorem <a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a>, the location of the object
-<!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->Q</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->x</mi><mo 
-class="MathClass-punc">,</mo><mi 
->y</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> on the circle is found
-using the equations <!--l. 591--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 591--><math 
+>T</mi></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>4</mn><mi 
+>π</mi></mrow><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow></mfrac></math>
+radians per second. Putting these two pieces of information together, we have that
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >y</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>. Hence, at
-time <!--l. 591--><math 
+class="MathClass-rel">=</mo><mn>6</mn><mn>4</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>4</mn><mi 
+>π</mi></mrow><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow></mfrac><mi 
+>t</mi></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math> describes the
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->t</mi></math>, the object
-is at the point <!--l. 591--><math 
+>y</mi></math>-coordinate on the Giant
+Wheel after <!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi></math> seconds,
+assuming it is centered at <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-punc">,</mo><mi 
->r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-We have just argued the following.
-</p><!--l. 600--><p class="indent" >   <div class="resultbox"><div class="bbm">
-</p>
-   <div class="newtheorem">
-<!--l. 600--><p class="noindent" ><span class="head">
-<a 
- id="x4-7014r3"></a>
-<span 
-class="cmbx-10x-x-109">Equation 1.3.</span>  </span> Suppose an object is traveling in a circular path of radius
-<!--l. 600--><math 
+class="MathClass-open" stretchy="false">(</mo><mn>0</mn><mo 
+class="MathClass-punc">,</mo><mn>0</mn><mo 
+class="MathClass-close" stretchy="false">)</mo></math>
+with <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->r</mi></math>
-centered at the origin with constant angular velocity <!--l. 600--><math 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>0</mn></math> corresponding to
+the point <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->ω</mi></math>.
-If <!--l. 600--><math 
+>Q</mi></math>. In order to
+find an expression for <!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>h</mi></math>,
+we take the point <!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>O</mi></math>
+in the figure as the origin. Since the base of the Giant Wheel ride is
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>8</mn></math>
+feet above the ground and the Giant Wheel itself has a radius of
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>6</mn><mn>4</mn></math> feet, its
+center is <!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>7</mn><mn>2</mn></math>
+feet above the ground. To account for this vertical shift
+upward,<span class="footnote-mark"><a id="fn4x2-bk" href="#fn4x2"><sup class="textsuperscript">4</sup></a></span><a 
+ id="x11-34023f4"></a> we add
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>7</mn><mn>2</mn></math> to our formula for
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>y</mi></math> to obtain the new
+formula <!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>h</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>y</mi><mo 
+class="MathClass-bin">+</mo><mn>7</mn><mn>2</mn><mo 
+class="MathClass-rel">=</mo><mn>6</mn><mn>4</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>4</mn><mi 
+>π</mi></mrow><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow></mfrac><mi 
+>t</mi></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>7</mn><mn>2</mn></math>. Next, we need
+to adjust things so that <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >t</mi><mo 
 class="MathClass-rel">=</mo><mn>0</mn></math>
-corresponds to the point <!--l. 600--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->r</mi><mo 
-class="MathClass-punc">,</mo><mn>0</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></math>,
-then the <!--l. 600--><math 
+corresponds to the point <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->x</mi></math>
-and <!--l. 600--><math 
+>P</mi></math>
+instead of the point <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->y</mi></math>
-coordinates of the object are functions of <!--l. 600--><math 
+>Q</mi></math>.
+This is where the phase comes into play. Geometrically, we need to shift the angle
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->t</mi></math>
-and are given by <!--l. 600--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 600--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-                                                                     
-
-                                                                     
-Here, <!--l. 600--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->ω</mi><mo 
-class="MathClass-rel">&#x003E;</mo><mn>0</mn></math>
-indicates a counter-clockwise direction and <!--l. 600--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->ω</mi><mo 
-class="MathClass-rel">&#x003C;</mo><mn>0</mn></math>
-indicates a clockwise direction.
-</p>
-   </div>
-<!--l. 600--><p class="indent" >
-</div></div>
-</p>
-<div class="center" 
->
-<!--l. 604--><p class="noindent" >
-</p><!--l. 606--><p class="noindent" >   
-</p><!--l. 606--><p class="noindent" ><div class="szfig"><img src="figs/10_2/10_2_041.svg" alt="figure" /></div>
-</p><!--l. 608--><p class="noindent" >Equations for Circular Motion
-</p>
-</div>
-   <div class="newtheorem">
-<!--l. 612--><p class="noindent" ><span class="head">
-<a 
- id="x4-7015r7"></a>
-<span 
-class="cmbx-10x-x-109">Example 1.2.7.</span>  </span>Suppose we are in the situation of Example <a 
-href="bookse1-1.html#x3-3011r5">1.1.5<!--tex4ht:ref: EarthRotationEx --></a>. Find
-the equations of motion of Lakeland Community College as the earth rotates.
-</p><!--l. 617--><p class="indent" >   <span 
-class="cmbx-10x-x-109">Solution. </span>From Example <a 
-href="bookse1-1.html#x3-3011r5">1.1.5<!--tex4ht:ref: EarthRotationEx --></a>, we take <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->r</mi><mo 
-class="MathClass-rel">=</mo><mn>2</mn><mn>9</mn><mn>6</mn><mn>0</mn></math>
-miles and and <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->ω</mi><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->π</mi></mrow><mrow 
-><mn>1</mn><mn>2</mn><mspace width="0.17em" class="thinspace"/><mstyle 
-class="text"><mtext  >hours</mtext></mstyle></mrow></mfrac></math>.
-Hence, the equations of motion are <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mn>2</mn><mn>9</mn><mn>6</mn><mn>0</mn><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
-><mi 
->π</mi></mrow><mrow 
-><mn>1</mn><mn>2</mn></mrow></mfrac><mi 
->t</mi></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>
-and <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi><mo 
-class="MathClass-rel">=</mo><mi 
->r</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->ω</mi><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mn>2</mn><mn>9</mn><mn>6</mn><mn>0</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
-><mi 
->π</mi></mrow><mrow 
-><mn>1</mn><mn>2</mn></mrow></mfrac><mi 
->t</mi></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></math>,
-where <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi></math>
-and <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi></math>
-are measured in miles and <!--l. 617--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math>
-is measured in hours.                                                                     □
-</p>
-   </div>
-<!--l. 619--><p class="indent" >
-                                                                     
-
-                                                                     
-</p><!--l. 621--><p class="indent" >   In addition to circular motion, Theorem <a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a> is also
-the key to developing what is usually called ‘right triangle’
-trigonometry.<span class="footnote-mark"><a id="fn11x1-bk" href="#fn11x1"><sup class="textsuperscript">11</sup></a></span><a 
- id="x4-7016f11"></a>
-As we shall see in the sections to come, many applications in trigonometry
-involve finding the measures of the angles in, and lengths of the sides of, right
-triangles. Indeed, we made good use of some properties of right triangles to find
-the exact values of the cosine and sine of many of the angles in Example
-<a 
-href="bookse2.html#x4-6004r1">1.2.1<!--tex4ht:ref: cosinesineviaunitcircle --></a>, so the following development shouldn’t be that much of a surprise.
-Consider the generic right triangle below with corresponding acute angle
-<!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>. The side
-with length <!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->a</mi></math>
-is called the side of the triangle <span 
-class="cmti-10x-x-109">adjacent  </span>to
-<!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>; the side with length
-<!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->b</mi></math> is called the side of the
-triangle <span 
-class="cmti-10x-x-109">opposite </span><!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>; and the
-remaining side of length <!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->c</mi></math>
-(the side opposite the right angle) is called the hypotenuse. We
-now imagine drawing this triangle in Quadrant I so that the angle
-<!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-is in standard position with the adjacent side to
-<!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math> lying along the
-positive <!--l. 621--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi></math>-axis.
-</p><!--l. 625--><p class="indent" >      
-<!--tex4ht:inline--></p><div class="tabular"> <table id="TBL-43" class="tabular" 
- 
-><colgroup id="TBL-43-1g"><col 
-id="TBL-43-1" /><col 
-id="TBL-43-2" /><col 
-id="TBL-43-3" /></colgroup><tr  
- style="vertical-align:baseline;" id="TBL-43-1-"><td  style="white-space:nowrap; text-align:left; vertical-align:middle;" id="TBL-43-1-1"  
-class="td11"> <!--l. 627--><p class="noindent" ><div class="szfig"><img src="figs/10_2/10_2_042.svg" alt="figure" /></div>
- </p><!--l. 628--><p class="noindent" >                                </p></td><td  style="white-space:nowrap; text-align:left; vertical-align:middle;" id="TBL-43-1-2"  
-class="td11"> <!--l. 630--><p class="noindent" >       </p></td><td  style="white-space:nowrap; text-align:left; vertical-align:middle;" id="TBL-43-1-3"  
-class="td11"> <!--l. 632--><p class="noindent" ><div class="szfig"><img src="figs/10_2/10_2_043.svg" alt="figure" /></div>                                </p></td>
-   </tr></table>
-</div>
-<!--l. 636--><p class="indent" >   According to the Pythagorean Theorem,
-<!--l. 636--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><msup><mrow 
-><mi 
->a</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
-><mi 
->b</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-rel">=</mo><msup><mrow 
-><mi 
->c</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></math>, so that the point
-<!--l. 636--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->P</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->a</mi><mo 
-class="MathClass-punc">,</mo><mi 
->b</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> lies on a circle of
-radius <!--l. 636--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->c</mi></math>. Theorem
-<a 
-href="#x4-7002r3">1.3<!--tex4ht:ref: cosinesinecircle --></a> tells us that <!--l. 636--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->a</mi></mrow><mrow 
-><mi 
->c</mi></mrow></mfrac></math> and
-<!--l. 636--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->b</mi></mrow><mrow 
-><mi 
->c</mi></mrow></mfrac></math>, so we have determined
-the cosine and sine of <!--l. 636--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-in terms of the lengths of the sides of the right triangle. Thus we have the
-following theorem.
-</p><!--l. 646--><p class="indent" >   <div class="resultbox isthm"><div class="bbm">
-</p>
-   <div class="newtheorem">
-<!--l. 646--><p class="noindent" ><span class="head">
-<a 
- id="x4-7017r4"></a>
-                                                                     
-
-                                                                     
-<span 
-class="cmbx-10x-x-109">Theorem 1.4.</span>  </span> Suppose <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-is an acute angle residing in a right triangle. If the length of the side adjacent
-to <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-is <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->a</mi></math>,
-the length of the side opposite <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>
-is <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->b</mi></math>,
-and the length of the hypotenuse is <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->c</mi></math>,
-then <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow><mi 
->a</mi></mrow><mrow><mi 
->c</mi></mrow></mfrac></math>
-and <!--l. 646--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mfrac><mrow><mi 
->b</mi></mrow><mrow><mi 
->c</mi></mrow></mfrac></math>.
-</p>
-   </div>
-<!--l. 646--><p class="indent" >
-</p><!--l. 646--><p class="indent" >   </div></div>
-</p>
-   <div class="newtheorem">
-<!--l. 650--><p class="noindent" ><span class="head">
-<a 
- id="x4-7018r8"></a>
-<span 
-class="cmbx-10x-x-109">Example 1.2.8.</span>  </span> Find the measure of the missing angle and the lengths
-of the missing sides of:
-</p>
-<div class="center" 
->
-<!--l. 652--><p class="noindent" >
-</p><!--l. 654--><p class="noindent" ><div class="szfig"><img src="figs/10_2/10_2_044.svg" alt="figure" /></div>
-</p>
-</div>
-<!--l. 658--><p class="indent" >   <span 
-class="cmbx-10x-x-109">Solution. </span>The first and easiest task is to find the measure
-of the missing angle. Since the sum of angles of a triangle is
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo></math>, we know that the missing
-angle has measure <!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>1</mn><mn>8</mn><mn>0</mn><mo>&#176;</mo><mo 
-class="MathClass-bin">−</mo><mn>3</mn><mn>0</mn><mo>&#176;</mo><mo 
-class="MathClass-bin">−</mo><mn>9</mn><mn>0</mn><mo>&#176;</mo><mo 
-class="MathClass-rel">=</mo><mn>6</mn><mn>0</mn><mo>&#176;</mo></math>.
-We now proceed to find the lengths of the remaining two sides of the triangle. Let
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->c</mi></math>
-                                                                     
-
-                                                                     
-denote the length of the hypotenuse of the triangle. By Theorem <a 
-href="#x4-7017r4">1.4<!--tex4ht:ref: cosinesinetriangle --></a>, we have
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>3</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>7</mn></mrow><mrow 
-><mi 
->c</mi></mrow></mfrac></math>, or
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->c</mi><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>7</mn></mrow><mrow 
-><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>3</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mfrac></math>. Since
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>3</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow><mrow 
-><mn>2</mn></mrow></mfrac></math>, we have, after the usual
-fraction gymnastics, <!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->c</mi><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>1</mn><mn>4</mn><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow><mrow 
-><mn>3</mn></mrow></mfrac></math>.
-At this point, we have two ways to proceed to find the length of the side opposite the
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>3</mn><mn>0</mn><mo>&#176;</mo></math> angle, which
-we’ll denote <!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->b</mi></math>.
-We know the length of the adjacent side is
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>7</mn></math> and the length of
-the hypotenuse is <!--l. 658--><math 
+>𝜃</mi></math> in the figure back
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mfrac><mrow 
-><mn>1</mn><mn>4</mn><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow><mrow 
-><mn>3</mn></mrow></mfrac></math>,
-so we could use the Pythagorean Theorem to find the missing side and solve
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><msup><mrow 
-><mo 
-class="MathClass-open" stretchy="false">(</mo><mn>7</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-bin">+</mo><msup><mrow 
 ><mi 
->b</mi></mrow><mrow 
-><mn>2</mn></mrow></msup 
-><mo 
-class="MathClass-rel">=</mo><msup><mrow 
-><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
-><mn>1</mn><mn>4</mn><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow><mrow 
-><mn>3</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><mrow 
-><mn>2</mn></mrow></msup 
-></math> for
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->b</mi></math>.
-Alternatively, we could use Theorem <a 
-href="#x4-7017r4">1.4<!--tex4ht:ref: cosinesinetriangle --></a>, namely that
-<!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>3</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mi 
->b</mi></mrow><mrow 
-><mi 
->c</mi></mrow></mfrac></math>. Choosing the
-latter, we find <!--l. 658--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->b</mi><mo 
-class="MathClass-rel">=</mo><mi 
->c</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mn>3</mn><mn>0</mn><mo>&#176;</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>1</mn><mn>4</mn><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow><mrow 
-><mn>3</mn></mrow></mfrac><mo 
-class="MathClass-bin">⋅</mo><mfrac><mrow 
-><mn>1</mn></mrow><mrow 
-><mn>2</mn></mrow></mfrac><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>7</mn><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow><mrow 
-><mn>3</mn></mrow></mfrac></math>.
-The triangle with all of its data is recorded below.
-</p>
-<div class="center" 
->
-<!--l. 660--><p class="noindent" >
-</p><!--l. 662--><p class="noindent" ><div class="szfig"><img src="figs/10_2/10_2_045.svg" alt="figure" /></div>
-</p>
-</div><!--l. 666--><p class="indent" >                                                                   □
-</p>
-   </div>
-<!--l. 668--><p class="indent" >
-</p><!--l. 672--><p class="indent" >   We close this section by noting that we can easily extend the
-functions cosine and sine to real numbers by identifying a real number
-<!--l. 672--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math> with the angle
-<!--l. 672--><math 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math> radians. From Section
+<a 
+href="bookse1-2-1.html#x4-700010.2.1">1.2.1<!--tex4ht:ref: cosinesinebeyond --></a>, we know <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >𝜃</mi><mo 
 class="MathClass-rel">=</mo><mi 
->t</mi></math> radians. Using this
-identification, we define <!--l. 672--><math 
+>ω</mi><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>4</mn><mi 
+>π</mi></mrow><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow></mfrac><mi 
+>t</mi></math>,
+so we (temporarily) write the height in terms of
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+display="inline" ><mi 
+>𝜃</mi></math> as
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>h</mi><mo 
+class="MathClass-rel">=</mo><mn>6</mn><mn>4</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mi 
+>𝜃</mi></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>7</mn><mn>2</mn></math>. Subtracting
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math> from
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>𝜃</mi></math> gives the
+final answer <!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>h</mi><mo 
 class="MathClass-open" stretchy="false">(</mo><mi 
 >t</mi><mo 
 class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
+class="MathClass-rel">=</mo><mn>6</mn><mn>4</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mi 
 >𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 672--><math 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>7</mn><mn>2</mn><mo 
+class="MathClass-rel">=</mo><mn>6</mn><mn>4</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mn>4</mn><mi 
+>π</mi></mrow><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow></mfrac><mi 
+>t</mi><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>7</mn><mn>2</mn></math>.
+We can check the reasonableness of our answer by graphing
+<!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+display="inline" ><mi 
+>y</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>h</mi><mo 
 class="MathClass-open" stretchy="false">(</mo><mi 
 >t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->𝜃</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>. In practice this
-means expressions like <!--l. 672--><math 
+class="MathClass-close" stretchy="false">)</mo></math> over the
+interval <!--l. 58--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->π</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and <!--l. 672--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mn>2</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
+display="inline" ><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mn>0</mn><mo 
+class="MathClass-punc">,</mo><mfrac><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow></math>.
+</p>
                                                                      
 
                                                                      
-can be found by regarding the inputs as angles in radian measure or real
-numbers; the choice is the reader’s. If we trace the identification of real numbers
-<!--l. 672--><math 
+<div class="center" 
+>
+<!--l. 60--><p class="noindent" >
+</p><!--l. 62--><p class="noindent" ><div class="szfig"><img src="figs/11_1/11_1_003.svg" alt="figure" /></div>
+</p>
+</div><!--l. 66--><p class="indent" >                                                                   □
+</p>
+   </div>
+<!--l. 68--><p class="indent" >
+</p><!--l. 70--><p class="indent" >   A few remarks about Example <a 
+href="#x11-34021r1">2.1.1<!--tex4ht:ref: ycoordonwheel --></a> are in order. First, note that the amplitude
+of <!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>6</mn><mn>4</mn></math>
+in our answer corresponds to the radius of the Giant Wheel. This
+means that passengers on the Giant Wheel never stray more than
+<!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>6</mn><mn>4</mn></math>
+feet vertically from the center of the Wheel, which makes
+sense. Second, the phase shift of our answer works out to be
+<!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mfrac><mrow 
+><mi 
+>π</mi><mo 
+class="MathClass-bin">∕</mo><mn>2</mn></mrow><mrow 
+><mn>4</mn><mi 
+>π</mi><mo 
+class="MathClass-bin">∕</mo><mn>1</mn><mn>2</mn><mn>7</mn></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>1</mn><mn>2</mn><mn>7</mn></mrow><mrow 
+><mn>8</mn></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>8</mn><mn>7</mn><mn>5</mn></math>. This
+represents the ‘time delay’ (in seconds) we introduce by starting the motion at the point
+<!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>P</mi></math> as opposed to the
+point <!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>Q</mi></math>. Said differently,
+passengers which ‘start’ at <!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>P</mi></math>
+take <!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>8</mn><mn>7</mn><mn>5</mn></math> seconds to ‘catch
+up’ to the point <!--l. 70--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>Q</mi></math>.
+</p><!--l. 74--><p class="indent" >   Our next example revisits the daylight data first introduced in <a class="pcref" href="szprecalculus07042013.pdf#page=237">Precalculus Section 2.5</a>,
+Exercise 6b.
+</p>
+   <div class="newtheorem">
+<!--l. 76--><p class="noindent" ><span class="head">
+<a 
+ id="x11-34024r2"></a>
+<span 
+class="cmbx-10x-x-109">Example 2.1.2.</span>  </span> According to the <a 
+href="http://aa.usno.navy.mil/data/docs/RS_OneYear.php" ><span class="underline">U.S. Naval Observatory</span></a> website, the
+number of hours <!--l. 76--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>H</mi></math>
+of daylight that Fairbanks, Alaska received on the 21st day of the <!--l. 76--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>n</mi></math>th
+month of 2009 is given below. Here <!--l. 76--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>1</mn></math>
+represents January 21, 2009, <!--l. 76--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn></math>
+represents February 21, 2009, and so on.
+                                                                     
+
+                                                                     
+</p><!--l. 82--><p class="noindent" ><!--tex4ht:inline--></p><div class="tabular"> <table id="TBL-174" class="tabular" 
+rules="groups" 
+><colgroup id="TBL-174-1g"><col 
+id="TBL-174-1" /></colgroup><colgroup id="TBL-174-2g"><col 
+id="TBL-174-2" /></colgroup><colgroup id="TBL-174-3g"><col 
+id="TBL-174-3" /></colgroup><colgroup id="TBL-174-4g"><col 
+id="TBL-174-4" /></colgroup><colgroup id="TBL-174-5g"><col 
+id="TBL-174-5" /></colgroup><colgroup id="TBL-174-6g"><col 
+id="TBL-174-6" /></colgroup><colgroup id="TBL-174-7g"><col 
+id="TBL-174-7" /></colgroup><colgroup id="TBL-174-8g"><col 
+id="TBL-174-8" /></colgroup><colgroup id="TBL-174-9g"><col 
+id="TBL-174-9" /></colgroup><colgroup id="TBL-174-10g"><col 
+id="TBL-174-10" /></colgroup><colgroup id="TBL-174-11g"><col 
+id="TBL-174-11" /></colgroup><colgroup id="TBL-174-12g"><col 
+id="TBL-174-12" /></colgroup><colgroup id="TBL-174-13g"><col 
+id="TBL-174-13" /></colgroup><tr class="bt"  
+ style="vertical-align:baseline;" id="TBL-174-1-"><td  style="text-align:left; white-space:nowrap;" id="TBL-174-1-1"  
+class="td11"> <span 
+class="cmr-10">Month   </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-2"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-3"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-4"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-5"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-6"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-7"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-8"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-9"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-10"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-11"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-12"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-1-13"  
+class="td11">     </td></tr><tr  
+ style="vertical-align:baseline;" id="TBL-174-2-"><td  style="text-align:left; white-space:nowrap;" id="TBL-174-2-1"  
+class="td11"> <span 
+class="cmr-10">Number </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-2"  
+class="td11"> <span 
+class="cmr-10">1 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-3"  
+class="td11"> <span 
+class="cmr-10">2 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-4"  
+class="td11"> <span 
+class="cmr-10">3 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-5"  
+class="td11"> <span 
+class="cmr-10">4 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-6"  
+class="td11"> <span 
+class="cmr-10">5 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-7"  
+class="td11"> <span 
+class="cmr-10">6 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-8"  
+class="td11"> <span 
+class="cmr-10">7 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-9"  
+class="td11"> <span 
+class="cmr-10">8 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-10"  
+class="td11"> <span 
+class="cmr-10">9 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-11"  
+class="td11"> <span 
+class="cmr-10">10 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-12"  
+class="td11"> <span 
+class="cmr-10">11 </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-2-13"  
+class="td11"> <span 
+class="cmr-10">12</span></td>
+</tr><tr class="bt"  
+ style="vertical-align:baseline;" id="TBL-174-3-"><td  style="text-align:left; white-space:nowrap;" id="TBL-174-3-1"  
+class="td11"> <span 
+class="cmr-10">Hours of  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-2"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-3"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-4"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-5"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-6"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-7"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-8"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-9"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-10"  
+class="td11">      </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-11"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-12"  
+class="td11">     </td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-3-13"  
+class="td11">     </td>
+</tr><tr class="bb"  
+ style="vertical-align:baseline;" id="TBL-174-4-"><td  style="text-align:left; white-space:nowrap;" id="TBL-174-4-1"  
+class="td11"> <span 
+class="cmr-10">Daylight  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-2"  
+class="td11"> <span 
+class="cmr-10">5.8  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-3"  
+class="td11"> <span 
+class="cmr-10">9.3  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-4"  
+class="td11"> <span 
+class="cmr-10">12.4  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-5"  
+class="td11"> <span 
+class="cmr-10">15.9  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-6"  
+class="td11"> <span 
+class="cmr-10">19.4  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-7"  
+class="td11"> <span 
+class="cmr-10">21.8  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-8"  
+class="td11"> <span 
+class="cmr-10">19.4  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-9"  
+class="td11"> <span 
+class="cmr-10">15.6  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-10"  
+class="td11"> <span 
+class="cmr-10">12.4  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-11"  
+class="td11"> <span 
+class="cmr-10">9.1  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-12"  
+class="td11"> <span 
+class="cmr-10">5.6  </span></td><td  style="text-align:right; white-space:nowrap;" id="TBL-174-4-13"  
+class="td11"> <span 
+class="cmr-10">3.3  </span></td>
+</tr></table></div>
+<!--l. 94--><p class="indent" >
+     </p><ol  class="enumerate1" >
+<li 
+  class="enumerate" id="x11-34026x1">
+     <!--l. 96--><p class="noindent" > Find a sinusoid which models these data and use a graphing utility
+     to graph your answer along with the data.
+     </p></li>
+<li 
+  class="enumerate" id="x11-34028x2">
+     <!--l. 98--><p class="noindent" >Compare your answer to part <a 
+href="#x11-34026x1">1<!--tex4ht:ref: roughsinusoidfit --></a> to one obtained using the regression
+     feature of a calculator.
+</p>
+     </li></ol>
+<!--l. 102--><p class="indent" >   <span 
+class="cmbx-10x-x-109">Solution.</span>
+</p><!--l. 104--><p class="indent" >
+     </p><ol  class="enumerate1" >
+<li 
+  class="enumerate" id="x11-34030x1">
+     <!--l. 106--><p class="noindent" >To get a feel for the data, we plot it below.
+</p>
+     <div class="center" 
+>
+<!--l. 108--><p class="noindent" >
+</p><!--l. 110--><p class="noindent" ><div class="szfig"><img src="figs/11_1/11_1_004.svg" alt="figure" /></div>
+</p>
+</div>
+     <!--l. 116--><p class="noindent" >The  data  certainly  appear
+     sinusoidal,<span class="footnote-mark"><a id="fn5x2-bk" href="#fn5x2"><sup class="textsuperscript">5</sup></a></span><a 
+ id="x11-34031f5"></a>
+     but when it comes down to it, fitting a sinusoid to data manually
+                                                                     
+
+                                                                     
+     is not an exact science. We do our best to find the constants
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi></math>,
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ω</mi></math>,
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ϕ</mi></math> and
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi></math> so that the
+     function <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>H</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mi 
+>A</mi><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>ω</mi><mi 
+>t</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>ϕ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mi 
+>B</mi></math>
+     closely matches the data. We first go after the vertical shift
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi></math>
+     whose value determines the baseline. In a typical sinusoid, the value of
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi></math>
+     is the average of the maximum and minimum values. So here we take
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>B</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>3</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>3</mn><mo 
+class="MathClass-bin">+</mo><mn>2</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>8</mn></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn></math>. Next is the
+     amplitude <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi></math>
+     which is the displacement from the baseline to the maximum (and minimum) values. We
+     find <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn><mn>1</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>8</mn><mo 
+class="MathClass-bin">−</mo><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn><mo 
+class="MathClass-bin">−</mo><mn>3</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>3</mn><mo 
+class="MathClass-rel">=</mo><mn>9</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>2</mn><mn>5</mn></math>. At this
+     point, we have <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>H</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>9</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>2</mn><mn>5</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>ω</mi><mi 
+>t</mi><mo 
+class="MathClass-bin">+</mo><mi 
+>ϕ</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-bin">+</mo><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn></math>.
+     Next, we go after the angular frequency
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ω</mi></math>.
+     Since the data collected is over the span of a year (12 months), we take the period
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>T</mi><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>2</mn></math>
+     months.<span class="footnote-mark"><a id="fn6x2-bk" href="#fn6x2"><sup class="textsuperscript">6</sup></a></span><a 
+ id="x11-34032f6"></a>
+     This means <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ω</mi><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>2</mn><mi 
+>π</mi></mrow><mrow 
+><mi 
+>T</mi></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mn>2</mn><mi 
+>π</mi></mrow><mrow 
+><mn>1</mn><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>6</mn></mrow></mfrac></math>.
+     The last quantity to find is the phase
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>ϕ</mi></math>.
+     Unlike the previous example, it is easier in this case to find the phase shift
+     <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>ϕ</mi></mrow><mrow 
+><mi 
+>ω</mi></mrow></mfrac></math>. Since we
+     picked <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>A</mi><mo 
+class="MathClass-rel">&#x003E;</mo><mn>0</mn></math>,
+     the phase shift corresponds to the first value of
+     <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
 >t</mi></math> with
-angles <!--l. 672--><math 
+     <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->𝜃</mi></math>
-in radian measure to its roots on page <a 
-href="bookse1.html#x3-2121x1">29<!--tex4ht:ref: wrappingfunction --></a>, we can spell out
-this correspondence more precisely. For each real number
-<!--l. 672--><math 
+>H</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo><mo 
+class="MathClass-rel">=</mo><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn></math> (the baseline
+     value).<span class="footnote-mark"><a id="fn7x2-bk" href="#fn7x2"><sup class="textsuperscript">7</sup></a></span><a 
+ id="x11-34033f7"></a> Here, we
+     choose <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->t</mi></math>, we associate an
-oriented arc <!--l. 672--><math 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>3</mn></math>, since its
+     corresponding <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->t</mi></math> units in
-length with initial point <!--l. 672--><math 
+>H</mi></math>
+     value of <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>4</mn></math> is closer
+     to <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn></math> than the next
+     value, <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>5</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>9</mn></math>, which
+     corresponds to <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>4</mn></math>.
+     Hence, <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mo 
-class="MathClass-open" stretchy="false">(</mo><mn>1</mn><mo 
-class="MathClass-punc">,</mo><mn>0</mn><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and endpoint <!--l. 672--><math 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>ϕ</mi></mrow><mrow 
+><mi 
+>ω</mi></mrow></mfrac><mo 
+class="MathClass-rel">=</mo><mn>3</mn></math>,
+     so <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->P</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+>ϕ</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>3</mn><mi 
+>ω</mi><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>6</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-rel">=</mo><mo 
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></math>. We
+     have <!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>H</mi><mo 
 class="MathClass-open" stretchy="false">(</mo><mi 
 >t</mi><mo 
 class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-punc">,</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
+class="MathClass-rel">=</mo><mn>9</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>2</mn><mn>5</mn><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>6</mn></mrow></mfrac><mi 
 >t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-</p>
-   <div class="tabular"> <table id="TBL-44" class="tabular" 
- 
-><colgroup id="TBL-44-1g"><col 
-id="TBL-44-1" /><col 
-id="TBL-44-2" /></colgroup><tr  
- style="vertical-align:baseline;" id="TBL-44-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-44-1-1"  
-class="td11"> <div class="szfig"><img src="figs/10_2/10_2_046.svg" alt="figure" /></div> </td><td  style="text-align:center; white-space:nowrap;" id="TBL-44-1-2"  
-class="td11">         <div class="szfig"><img src="figs/10_2/10_2_047.svg" alt="figure" /></div>  </td> </tr></table>
-</div>
-<!--l. 686--><p class="indent" >   In the same way we studied polynomial, rational, exponential,
-and logarithmic functions, we will study the trigonometric functions
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->f</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> and
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->g</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>.
-The first order of business is to find the domains and ranges of
-these functions. Whether we think of identifying the real number
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math> with the
-angle <!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi><mo 
-class="MathClass-rel">=</mo><mi 
->t</mi></math>
-radians, or think of wrapping an oriented arc around the Unit Circle
-to find coordinates on the Unit Circle, it should be clear that
-both the cosine and sine functions are defined for all real numbers
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math>. In other words,
-the domain of <!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->f</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and of <!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->g</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> is
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">(</mo><mo 
-class="MathClass-bin">−</mo><mi 
->∞</mi><mo 
-class="MathClass-punc">,</mo><mi 
->∞</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>. Since
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> and
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> represent
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->x</mi></math>- and
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->y</mi></math>-coordinates,
-respectively, of points on the Unit Circle, they both take on all of the values between
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-bin">−</mo><mn>1</mn></math> an
-<!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mn>1</mn></math>, inclusive. In other
-words, the range of <!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->f</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>
-and of <!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->g</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math> is the
-interval <!--l. 686--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">[</mo><mo 
-class="MathClass-bin">−</mo><mn>1</mn><mo 
-class="MathClass-punc">,</mo><mn>1</mn><mo 
-class="MathClass-close" stretchy="false">]</mo></math>.
-To summarize:
+class="MathClass-bin">−</mo><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-bin">+</mo><mn>1</mn><mn>2</mn><mo lspace="0em" rspace="0em" class="MathClass-punc">.</mo><mn>5</mn><mn>5</mn></math>.
                                                                      
 
                                                                      
-</p><!--l. 706--><p class="indent" >   <div class="resultbox isthm"><div class="bbm">
-</p>
-   <div class="newtheorem">
-<!--l. 706--><p class="noindent" ><span class="head">
-<a 
- id="x4-7019r5"></a>
-<span 
-class="cmbx-10x-x-109">Theorem 1.5.</span>  </span>  <span 
-class="cmbx-10x-x-109">Domain  and  Range  of  the  Cosine  and  Sine</span>
-<span 
-class="cmbx-10x-x-109">Functions:</span>
-</p>
-   <div class="tabular"> <table id="TBL-45" class="tabular" 
- 
-><colgroup id="TBL-45-1g"><col 
-id="TBL-45-1" /><col 
-id="TBL-45-2" /></colgroup><tr  
- style="vertical-align:baseline;" id="TBL-45-1-"><td  style="text-align:left; white-space:nowrap;" id="TBL-45-1-1"  
-class="td11">         <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-bin">∙</mo><mspace width="0.17em" class="thinspace"/></math> The function <!--l. 706--><math 
+     Below is a graph of our data with the curve
+     <!--l. 116--><math 
  xmlns="http://www.w3.org/1998/Math/MathML"  
 display="inline" ><mi 
->f</mi><mo 
+>y</mi><mo 
+class="MathClass-rel">=</mo><mi 
+>H</mi><mo 
 class="MathClass-open" stretchy="false">(</mo><mi 
 >t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>  </td><td  style="text-align:left; white-space:nowrap;" id="TBL-45-1-2"  
-class="td11">                       <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-bin">∙</mo><mspace width="0.17em" class="thinspace"/></math> The function <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->g</mi><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>  </td>
-</tr><tr 
-class="vspace" style="font-size:4.0pt"><td 
->&nbsp;</td><td 
->&nbsp;</td></tr><tr  
- style="vertical-align:baseline;" id="TBL-45-2-"><td  style="text-align:left; white-space:nowrap;" id="TBL-45-2-1"  
-class="td11">               – has domain <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">(</mo><mo 
-class="MathClass-bin">−</mo><mi 
->∞</mi><mo 
-class="MathClass-punc">,</mo><mi 
->∞</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>                                                                                               </td><td  style="text-align:left; white-space:nowrap;" id="TBL-45-2-2"  
-class="td11">                           – has domain <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">(</mo><mo 
-class="MathClass-bin">−</mo><mi 
->∞</mi><mo 
-class="MathClass-punc">,</mo><mi 
->∞</mi><mo 
-class="MathClass-close" stretchy="false">)</mo></math>                                                                                                 </td>
-</tr><tr 
-class="vspace" style="font-size:4.0pt"><td 
->&nbsp;</td><td 
->&nbsp;</td></tr><tr  
- style="vertical-align:baseline;" id="TBL-45-3-"><td  style="text-align:left; white-space:nowrap;" id="TBL-45-3-1"  
-class="td11">               – has range <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">[</mo><mo 
-class="MathClass-bin">−</mo><mn>1</mn><mo 
-class="MathClass-punc">,</mo><mn>1</mn><mo 
-class="MathClass-close" stretchy="false">]</mo></math>                                                                                                 </td><td  style="text-align:left; white-space:nowrap;" id="TBL-45-3-2"  
-class="td11">                           – has range <!--l. 706--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mo 
-class="MathClass-open" stretchy="false">[</mo><mo 
-class="MathClass-bin">−</mo><mn>1</mn><mo 
-class="MathClass-punc">,</mo><mn>1</mn><mo 
-class="MathClass-close" stretchy="false">]</mo></math>                                                                                                   </td>
-</tr><tr 
-class="vspace" style="font-size:4.0pt"><td 
->&nbsp;</td><td 
->&nbsp;</td></tr><tr  
- style="vertical-align:baseline;" id="TBL-45-4-"><td  style="text-align:left; white-space:nowrap;" id="TBL-45-4-1"  
-class="td11">                                                                                                                                                 </td> </tr></table>
+class="MathClass-close" stretchy="false">)</mo></math>.
+</p>
+     <div class="center" 
+>
+<!--l. 120--><p class="noindent" >
+</p><!--l. 122--><p class="noindent" ><img 
+src="./AppExtGraphics/Sinusoid01.jpg" alt="PIC"  
+width="130" height="130"  />
+</p>
 </div>
+     </li>
+<li 
+  class="enumerate" id="x11-34035x2">
+     <!--l. 126--><p class="noindent" >Using the ‘SinReg’ command, we graph the calculator’s regression
+     below.
+</p>
+     <div class="center" 
+>
+<!--l. 130--><p class="noindent" >
+</p>
+<div class="tabular"> <table id="TBL-175" class="tabular" 
+ 
+><colgroup id="TBL-175-1g"><col 
+id="TBL-175-1" /><col 
+id="TBL-175-2" /><col 
+id="TBL-175-3" /></colgroup><tr class="bb"  
+ style="vertical-align:baseline;" id="TBL-175-1-"><td  style="text-align:center; white-space:nowrap;" id="TBL-175-1-1"  
+class="td11"> <img 
+src="./AppExtGraphics/Sinusoid02.jpg" alt="PIC"  
+width="130" height="130"  />  </td><td  style="text-align:center; white-space:nowrap;" id="TBL-175-1-2"  
+class="td11"> <img 
+src="./AppExtGraphics/Sinusoid03.jpg" alt="PIC"  
+width="130" height="130"  />  </td><td  style="text-align:center; white-space:nowrap;" id="TBL-175-1-3"  
+class="td11"> <img 
+src="./AppExtGraphics/Sinusoid04.jpg" alt="PIC"  
+width="130" height="130"  />  </td></tr></table>
+</div></div>
+     <!--l. 142--><p class="noindent" >While both models seem to be reasonable fits to the data, the calculator
+     model is possibly the better fit. The calculator does not give us an
+     <!--l. 142--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>r</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></math>
+     value like it did for linear regressions in <a class="pcref" href="szprecalculus07042013.pdf#page=237">Precalculus Section 2.5</a>, nor does it give us an
+     <!--l. 142--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>R</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></math>
+     value like it did for quadratic, cubic and quartic regressions as in <a class="pcref" href="szprecalculus07042013.pdf#page=247">Precalculus Section
+     3.1</a>. The reason for this, much like the reason for the absence of
+     <!--l. 142--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><msup><mrow 
+><mi 
+>R</mi></mrow><mrow 
+><mn>2</mn></mrow></msup 
+></math>
+     for the logistic model in <a class="pcref" href="szprecalculus07042013.pdf#page=481">Precalculus Section 6.5</a>, is beyond the scope of this course.
+     We’ll just have to use our own good judgment when choosing the best
+     sinusoid model.                                                                     □
+                                                                     
+
+                                                                     
+</p>
+     </li></ol>
    </div>
-<!--l. 706--><p class="indent" >
-</p><!--l. 706--><p class="indent" >   </div></div>
-</p><!--l. 709--><p class="indent" >   <a 
- id="likesection.4"></a><a 
- id="x4-7020x4"></a>
-</p><!--l. 712--><p class="indent" >   Suppose, as in the Exercises, we are asked to solve an equation such as
-<!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mo 
-class="MathClass-bin">−</mo><mfrac><mrow 
-><mn>1</mn></mrow><mrow 
-><mn>2</mn></mrow></mfrac></math>.
-As we have already mentioned, the distinction between
-<!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math> as a real number and as
-an angle <!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi><mo 
-class="MathClass-rel">=</mo><mi 
->t</mi></math> radians is often
-blurred. Indeed, we solve <!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
-class="MathClass-open" stretchy="false">(</mo><mi 
->t</mi><mo 
-class="MathClass-close" stretchy="false">)</mo><mo 
-class="MathClass-rel">=</mo><mo 
-class="MathClass-bin">−</mo><mfrac><mrow 
-><mn>1</mn></mrow><mrow 
-><mn>2</mn></mrow></mfrac></math> in
-the exact same manner<span class="footnote-mark"><a id="fn12x1-bk" href="#fn12x1"><sup class="textsuperscript">12</sup></a></span><a 
- id="x4-7021f12"></a>
-as we did in Example <a 
-href="bookse2.html#x4-6095r5">1.2.5<!--tex4ht:ref: solveforangle --></a> number <a 
-href="bookse2.html#x4-6099x2">2<!--tex4ht:ref: sineisnegativehalf --></a>. Our solution is only cosmetically different in that the
-variable used is <!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi></math>
-rather than <!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->𝜃</mi></math>:
-<!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>7</mn><mi 
->π</mi></mrow><mrow 
-><mn>6</mn></mrow></mfrac><mo 
-class="MathClass-bin">+</mo><mn>2</mn><mi 
->π</mi><mi 
->k</mi></math> or
-<!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->t</mi><mo 
-class="MathClass-rel">=</mo><mfrac><mrow 
-><mn>1</mn><mn>1</mn><mi 
->π</mi></mrow><mrow 
-><mn>6</mn></mrow></mfrac><mo 
-class="MathClass-bin">+</mo><mn>2</mn><mi 
->π</mi><mi 
->k</mi></math> for
-integers, <!--l. 712--><math 
- xmlns="http://www.w3.org/1998/Math/MathML"  
-display="inline" ><mi 
->k</mi></math>.
-We will study the cosine and sine functions in greater detail in Section
-<a 
-href="bookse5.html#x7-1700010.5">1.5<!--tex4ht:ref: TrigGraphs --></a>. Until then, keep in mind that any properties of cosine and sine
-developed in the following sections which regard them as functions of <span 
-class="cmti-10x-x-109">angles</span>
-in <span 
-class="cmti-10x-x-109">radian </span>measure apply equally well if the inputs are regarded as <span 
-class="cmti-10x-x-109">real</span>
-<span 
-class="cmti-10x-x-109">numbers</span>.
-</p><!--l. 714--><p class="indent" >
-                                                                     
-
-                                                                     
+<!--l. 146--><p class="indent" >
+</p><!--l. 148--><p class="noindent" >
 </p>
-   <div class="footnotes"><!--l. 517--><p class="indent" >   <span class="footnote-mark"><a id="fn10x1" href="#fn10x1-bk"><sup class="textsuperscript">10</sup></a></span><span 
-class="cmr-9">Do you remember why?</span></p>
-<!--l. 621--><p class="indent" >      <span class="footnote-mark"><a id="fn11x1" href="#fn11x1-bk"><sup class="textsuperscript">11</sup></a></span><span 
-class="cmr-9">You may have been exposed to this in High School.</span></p>
-<!--l. 712--><p class="indent" >      <span class="footnote-mark"><a id="fn12x1" href="#fn12x1-bk"><sup class="textsuperscript">12</sup></a></span><span 
-class="cmr-9">Well, to be pedantic, we would be technically using ‘reference numbers’ or ‘reference</span>
+   <div class="footnotes"><!--l. 9--><p class="indent" >     <span class="footnote-mark"><a id="fn1x2" href="#fn1x2-bk"><sup class="textsuperscript">1</sup></a></span><span 
+class="cmr-9">See <a class="pcref" href="szprecalculus07042013.pdf#page=481">Precalculus Section 6.5</a>.</span></p><!--l. 9--><p class="indent" > <span class="footnote-mark"><a id="fn2x2" href="#fn2x2-bk"><sup class="textsuperscript">2</sup></a></span><span 
+class="cmr-9">Sine haters can use the co-function identity</span>
+<!--l. 9--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi class="qopname">cos</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mfrac><mrow 
+><mi 
+>π</mi></mrow><mrow 
+><mn>2</mn></mrow></mfrac><mo 
+class="MathClass-bin">−</mo><mi 
+>𝜃</mi></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo 
+class="MathClass-rel">=</mo><mi class="qopname">sin</mi><mo lspace="0em" rspace="0em">⁡<!--FUNCTION APPLICATION--></mo><!--nolimits--><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>𝜃</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math> <span 
+class="cmr-9">to</span>
 <span 
-class="cmr-9">arcs’ instead of ‘reference angles’ – but the idea is the same.</span></p>                                      </div>
+class="cmr-9">turn all of the sines into cosines.</span></p><!--l. 52--><p class="indent" > <span class="footnote-mark"><a id="fn3x2" href="#fn3x2-bk"><sup class="textsuperscript">3</sup></a></span><span 
+class="cmr-9">Otherwise, we could just observe the motion of the wheel from the other side.</span></p>
+<!--l. 58--><p class="indent" >      <span class="footnote-mark"><a id="fn4x2" href="#fn4x2-bk"><sup class="textsuperscript">4</sup></a></span><span 
+class="cmr-9">We are readjusting our ‘baseline’ from</span>
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>y</mi><mo 
+class="MathClass-rel">=</mo><mn>0</mn></math> <span 
+class="cmr-9">to</span>
+<!--l. 58--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>y</mi><mo 
+class="MathClass-rel">=</mo><mn>7</mn><mn>2</mn></math><span 
+class="cmr-9">.</span></p>
+<!--l. 116--><p class="noindent" ><span class="footnote-mark"><a id="fn5x2" href="#fn5x2-bk"><sup class="textsuperscript">5</sup></a></span><span 
+class="cmr-9">Okay, it appears to be the ‘</span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-bin">∧</mo></math><span 
+class="cmr-9">’</span>
+<span 
+class="cmr-9">shape we saw in some of the graphs in <a class="pcref" href="szprecalculus07042013.pdf#page=185">Precalculus Section 2.2</a>. Just humor us.</span></p>
+<!--l. 116--><p class="noindent" ><span class="footnote-mark"><a id="fn6x2" href="#fn6x2-bk"><sup class="textsuperscript">6</sup></a></span><span 
+class="cmr-9">Even though the data collected lies in the interval</span>
+<!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">[</mo><mn>1</mn><mo 
+class="MathClass-punc">,</mo><mn>1</mn><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">]</mo></math><span 
+class="cmr-9">, which has a length</span>
+<span 
+class="cmr-9">of </span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mn>1</mn><mn>1</mn></math><span 
+class="cmr-9">, we need to think</span>
+<span 
+class="cmr-9">of the data point at </span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>1</mn></math>
+<span 
+class="cmr-9">as a representative sample of the amount of daylight for every day in January. That is, it represents</span>
+<!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>H</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math> <span 
+class="cmr-9">over the</span>
+<span 
+class="cmr-9">interval </span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">[</mo><mn>0</mn><mo 
+class="MathClass-punc">,</mo><mn>1</mn><mo 
+class="MathClass-close" stretchy="false">]</mo></math><span 
+class="cmr-9">.</span>
+<span 
+class="cmr-9">Similarly, </span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>t</mi><mo 
+class="MathClass-rel">=</mo><mn>2</mn></math> <span 
+class="cmr-9">is</span>
+<span 
+class="cmr-9">a sample of </span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mi 
+>H</mi><mo 
+class="MathClass-open" stretchy="false">(</mo><mi 
+>t</mi><mo 
+class="MathClass-close" stretchy="false">)</mo></math>
+<span 
+class="cmr-9">over </span><!--l. 116--><math 
+ xmlns="http://www.w3.org/1998/Math/MathML"  
+display="inline" ><mo 
+class="MathClass-open" stretchy="false">[</mo><mn>1</mn><mo 
+class="MathClass-punc">,</mo><mn>2</mn><mo 
+class="MathClass-close" stretchy="false">]</mo></math><span 
+class="cmr-9">,</span>
+<span 
+class="cmr-9">and so forth.</span></p>
+<!--l. 116--><p class="noindent" ><span class="footnote-mark"><a id="fn7x2" href="#fn7x2-bk"><sup class="textsuperscript">7</sup></a></span><span 
+class="cmr-9">See the figure on page </span><a 
+href="#x11-34019x13"><span 
+class="cmr-9">613</span><!--tex4ht:ref: genericsinsuoidfigure --></a><span 
+class="cmr-9">.</span></p>
+</div>
+                                                                     
 
-<!--l. 45--><p class="indent" >   <a 
- id="tailbookse2.html"></a>  </p> 
+                                                                     
+
+<!--l. 52--><p class="indent" >   <a 
+ id="tailbookse8.html"></a>  </p> 
 <script>(function(){function m(){var n=document.querySelector(".topnav");if(!n)return;document.documentElement.style.setProperty("--navh",n.getBoundingClientRect().height+"px");}m();addEventListener("resize",m);addEventListener("load",m);})();</script>
 </body> 
 </html>
